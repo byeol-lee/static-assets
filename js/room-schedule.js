@@ -116,24 +116,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 year: 2027,
                 month: isEnglish ? 'Apr' : '4월',
                 text: [isEnglish ? 'Apr 30(Fri)' : '4월 30일(금)'],
-                align: ['center'],
+                align: ['right'],
                 arrow: ['top'],
-                bg: [true],
-                bgStart: ['10%'],
-                bgWidth: ['90%'],
-                offsetX: ['-85px', '-0px']
+                bg: [false],
+                bgStart: ['0%'],
+                bgWidth: ['0%'],
+                offsetX: ['10px']
             },
             {
                 row: isEnglish ? 'High season' : '성수기',
                 year: 2027,
                 month: isEnglish ? 'May' : '5월',
                 text: [isEnglish ? 'May 13(Thu)' : '5월 13일(목)'],
-                align: ['center'],
+                align: ['left'],
                 arrow: ['top'],
-                bg: [true],
-                bgStart: ['10%'],
-                bgWidth: ['90%'],
-                offsetX: ['-85px', '-0px']
+                bg: [false],
+                bgStart: ['0%'],
+                bgWidth: ['0%'],
+                offsetX: ['25px']
             },
             {
                 row: isEnglish ? 'Holidays' : '연휴',
