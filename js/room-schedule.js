@@ -101,7 +101,54 @@ document.addEventListener('DOMContentLoaded', () => {
                 bgStart: ['10%'],
                 bgWidth: ['90%'],
                 offsetX: ['-85px', '-0px']
+            },
+
+
+
+
+
+
+
+
+
+            {
+                row: isEnglish ? 'High season' : '성수기',
+                year: 2027,
+                month: isEnglish ? 'Apr' : '4월',
+                text: [isEnglish ? 'Apr 30(Fri)' : '4월 30일(금)'],
+                align: ['center'],
+                arrow: ['top'],
+                bg: [true],
+                bgStart: ['10%'],
+                bgWidth: ['90%'],
+                offsetX: ['-85px', '-0px']
+            },
+            {
+                row: isEnglish ? 'High season' : '성수기',
+                year: 2027,
+                month: isEnglish ? 'May' : '5월',
+                text: [isEnglish ? 'May 13(Thu)' : '5월 13일(목)'],
+                align: ['center'],
+                arrow: ['top'],
+                bg: [true],
+                bgStart: ['10%'],
+                bgWidth: ['90%'],
+                offsetX: ['-85px', '-0px']
+            },
+            {
+                row: isEnglish ? 'Holidays' : '연휴',
+                year: 2027,
+                month: isEnglish ? 'May' : '5월',
+                text: [isEnglish ? 'May 1(Sat) ~ 4(Tue),<br />May 14(Fri) ~ 15(Sat)' : '5월 1일(토) ~ 4일(화),<br />5월 14일(금) ~ 15일(토)'],
+                align: ['center'],
+                arrow: ['top'],
+                bg: [true],
+                bgStart: ['10%'],
+                bgWidth: ['90%'],
+                offsetX: ['-85px', '-0px']
             }
+
+
         ],
         island: [
             {
@@ -187,6 +234,48 @@ document.addEventListener('DOMContentLoaded', () => {
                 bgStart: ['2%', '81%'],
                 bgWidth: ['95%'],
                 offsetX: ['-86px']
+            },
+
+
+
+
+
+
+            {
+                row: isEnglish ? 'Low season' : '비수기',
+                year: 2027,
+                month: isEnglish ? 'May' : '5월',
+                text: [isEnglish ? 'May 13(Thu)' : '5월 13일(목)'],
+                align: ['left'],
+                arrow: ['top'],
+                bg: [false],
+                bgStart: ['0%'],
+                bgWidth: ['15%'],
+                offsetX: ['0px', '-0px']
+            },
+            {
+                row: isEnglish ? 'High season' : '성수기',
+                year: 2027,
+                month: isEnglish ? 'May' : '5월',
+                text: [isEnglish ? 'May 4(Tue)' : '5월 4일(화)'],
+                align: ['left'],
+                arrow: ['top'],
+                bg: [false],
+                bgStart: ['0%'],
+                bgWidth: ['15%'],
+                offsetX: ['0px', '-0px']
+            },
+            {
+                row: isEnglish ? 'High season' : '성수기',
+                year: 2027,
+                month: isEnglish ? 'May' : '5월',
+                text: [isEnglish ? 'May 1(Sat) ~ 3(Mon)' : '5월 1일(토) ~ 3일(월)'],
+                align: ['left'],
+                arrow: ['top'],
+                bg: [true, true],
+                bgStart: ['2%', '81%'],
+                bgWidth: ['15%'],
+                offsetX: ['0px', '-0px']
             }
             // {
             //     row: isEnglish ? 'High season' : '성수기',
