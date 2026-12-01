@@ -262,8 +262,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 arrow: ['top'],
                 bg: [false],
                 bgStart: ['0%'],
-                bgWidth: ['15%'],
-                offsetX: ['0px', '-0px']
+                bgWidth: ['0%'],
+                offsetX: ['17px']
             },
             {
                 row: isEnglish ? 'High season' : '성수기',
@@ -272,10 +272,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 text: [isEnglish ? 'May 1(Sat) ~<br />3(Mon)' : '5월 1일(토) ~<br />3일(월)'],
                 align: ['right'],
                 arrow: ['top'],
-                bg: [true, true],
+                bg: [true],
                 bgStart: ['0%'],
                 bgWidth: ['10%'],
-                offsetX: ['0px', '-0px']
+                offsetX: ['-67px']
             }
             // {
             //     row: isEnglish ? 'High season' : '성수기',
