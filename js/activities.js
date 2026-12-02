@@ -1,5 +1,87 @@
 const activities = [
     {
+        program: 'private-perfume',
+        title: '[제주공항] 프라이빗 퍼퓸 클래스',
+        subtitle: '100여 가지 프리미엄 향료로 완성하는 나만의 향수',
+        description: `
+        100여 가지의 프리미엄 향료를 활용해 나만의 이미지와 취향, 계절에 어울리는 특별한 향수를 만들어 보세요.<br />
+        전문적인 조향 가이드와 함께 세상에 하나뿐인 나만의 향을 완성할 수 있습니다.<br />
+        <br />
+        클래스는 약 90분간 진행되며, 50ml 오드 퍼퓸(Eau de Parfum)과 함께 전용 혜택으로 10ml 휴대용 향수까지 제작하실 수 있습니다.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/4HIhWYIS4gUdH1qDGHyJ_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/4HIhWYIS4gUdH1qDGHyJ_1_',
+            '/api/editor/attach/view/default/2026/12/i9a0N6zHwXHIPBY0VEHK_1_',
+            '/api/editor/attach/view/default/2026/12/FWstLTFwA2IASaBo7L5J_1_',
+            '/api/editor/attach/view/default/2026/12/C5eLUrGhJC1sYLKpa60O_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: `
+        매주 목요일 정기 휴무
+        `,
+        duration: `
+        12:00 ~ 19:00
+        `,
+        priceGeneral: `
+        1인: 60,000원<br />
+        2인 이상: 인당 55,000원
+        `,
+        priceGuest: `
+        10ml 휴대용 향수 제작
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 제주시 중앙로 183 2층<br />
+        (휘닉스 아일랜드에서 차량으로 약 60분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 소요 시간: 약 90분</p>
+        <p class="ref-bu-list">※ 한 타임당 한 팀만 진행되는 프라이빗 클래스로 최대 4인으로 예약 가능합니다.</p>
+        <p class="ref-bu-list">※ 고등학생부터 클래스 참여가 가능합니다.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSfmbk67s6n7SVjr5NvT0uMXO6RSvbUl_prZrwfoZk8Bs4jZiA/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
+        program: 'sunrise-ride',
+        title: '[성산] 일출 라이드',
+        subtitle: '성산 해안길을 달리고 오름에서 맞이하는 일출',
+        description: `
+        제주의 첫 햇살을 만나러 떠나는 아침 라이딩.<br />
+        새벽 공기를 가르며 자전거를 타고, 바다 위로 떠오르는 아름다운 일출을 감상해 보세요.<br />
+        고요한 제주 동쪽의 풍경과 함께 하루를 특별하게 시작하는 시간입니다.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/utGLG53TXTRxwOxfCpN8_1_',
+        heroImage: '/api/editor/attach/view/default/2026/12/utGLG53TXTRxwOxfCpN8_1_',
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        05:00 ~ 07:00 이내 출발
+        `,
+        priceGeneral: `
+        50,000원
+        `,
+        priceGuest: `
+        40,000원
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        (휘닉스 아일랜드에서 차량으로 약 5분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 소요 시간: 약 120분</p>
+        <p class="ref-bu-list">※ 포함 사항: 전기 자전거 대여 + 가이드 동행 + 사진 촬영 + 조식 제공</p>
+        <p class="ref-bu-list">※ 운동화와 걷기 편한 복장으로 참여 부탁드립니다.</p>
+        <p class="ref-bu-list">※ 만 7세 이상부터 접수가 가능하며, 키 130cm 미만의 어린이는 탑승이 어려울 수 있어 유아용 트레일러를 대여해 드립니다.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSd4iBdiH-bq-6VIwaTRlRs1Fg3gu0PS3ipHERJWS1-9gGiY3g/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
         program: 'zarolo-museum',
         title: '자롤로 뮤지엄',
         subtitle: '안경 없이 즐기는 3D·홀로그램 기반 실내 미디어 아트 체험 뮤지엄',
