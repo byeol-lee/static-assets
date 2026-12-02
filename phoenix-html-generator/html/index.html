@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>PHOENIX HOTELS &amp; RESORT</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <link rel="stylesheet" href="package-renewal-cms.css" />
+    <link rel="stylesheet" href="../css/package-renewal-cms.css" />
+    <!-- <link rel="stylesheet" href="https://byeol-lee.github.io/static-assets/phoenix-html-generator/css/package-renewal-cms.css" /> -->
 </head>
 
 <body>
@@ -168,7 +169,7 @@
                 <div class="mobile-frame-container" id="mobile-frame-container">
                     <div class="mobile-frame mobile-frame-fluid">
                         <iframe class="mobile-screen" id="preview-frame" title="미리보기"
-                            class="mobile-screen preview-frame"
+                            sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
                             srcdoc="<!doctype html><html lang='ko'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0, viewport-fit=cover'></head><body></body></html>"></iframe>
                     </div>
                 </div>
@@ -185,7 +186,10 @@
     </footer>
 
     <!-- 분리된 외부 JS 파일 로드 -->
-    <script src="package-renewal-cms.js"></script>
+    <script src="../js/extension-upload.js"></script>
+    <script src="../js/package-renewal-cms.js"></script>
+    <script src="../js/mobile-scroll.js"></script>
+    <!-- <script src="https://byeol-lee.github.io/static-assets/phoenix-html-generator/js/package-renewal-cms.js"></script> -->
 
 </body>
 

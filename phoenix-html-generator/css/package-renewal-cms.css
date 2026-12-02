@@ -1281,7 +1281,7 @@ textarea:focus::placeholder {
 }
 
 .app-container-workspace {
-    height: calc(100vh - 96px);
+    height: calc(100vh - 80px - 32px);
 }
 
 .textarea-bullets {
@@ -1715,8 +1715,4 @@ body,
     display: none;
     width: 0;
     height: 0;
-}
-
-.app-container-workspace {
-    height: calc(100vh - 96px - 48px);
 }
