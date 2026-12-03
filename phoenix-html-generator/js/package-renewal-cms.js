@@ -1509,6 +1509,21 @@ $(document).ready(function () {
     workspace.tabs[0].data = snapshotWorkspace();
     workspaceDefaults = JSON.parse(JSON.stringify(workspace.tabs[0].data));
 
+    // Repaint once navigation settles and whenever the extension restores the admin session.
+    let previewRefreshPending = false;
+    function refreshPreview() {
+        if (previewRefreshPending) return;
+        previewRefreshPending = true;
+        window.requestAnimationFrame(() => {
+            previewRefreshPending = false;
+            renderTemplate();
+        });
+    }
+
+    if (document.readyState === 'complete') refreshPreview();
+    else window.addEventListener('load', refreshPreview, { once: true });
+    window.addEventListener('phoenix:session-ready', refreshPreview);
+
     $('#btn-toggle-code').on('click', function () {
         if (!$('#code-output').is(':visible') && !validateRequiredFields()) return;
         $('#code-output').slideToggle();
