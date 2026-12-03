@@ -217,7 +217,7 @@ const activities = [
         <p class="ref-bu-list">※ Location: 41, Tosanjungang-ro 49beon-gil, Pyoseon-myeon, Seogwipo-si, Jeju-do, Republic of Korea<br />
         (Approx. 29 minutes by car from Playce Camp)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Duration: Approx. 60 minutes(including a 4 minutes scent preference test)</p>
+        <p class="ref-bu-list">※ Duration: Approx. 60 minutes(including a scent preference test that takes 4 minutes)</p>
         <p class="ref-bu-list">※ Discover scents suited to your preferences from 7 scent families and 67 ingredients.</p>
         <p class="ref-bu-list">※ Select 5 ingredients based on your test results to create your own perfume.</p>
         <p class="ref-bu-list">※ Your finished perfume is provided in a 30 ml bottle.</p>
@@ -368,7 +368,7 @@ const activities = [
         ],
         tags: ['REST', 'HEALING'],
         category: 'REST',
-        date: `Open daily(Closed Wednesdays)`,
+        date: `Open daily except Wednesdays`,
         duration: `11:00 ~ 17:00`,
         priceGeneral: `
         1-2 people: KRW 25,000<br />
@@ -454,7 +454,7 @@ const activities = [
         <br />
         <strong>Program A │ Glutinous Rice Makgeolli Making & Traditional Liquor Tasting</strong><br />
         A light introduction to Korean traditional liquor, where you can make your own glutinous rice makgeolli and taste six different brewery-made liquors.<br />
-        Take home your homemade makgeolli and a cotton wrapping cloth.(Permitted in carry-on baggage on domestic flights.)<br />
+        Take home your homemade makgeolli and a cotton wrapping cloth.(Permitted in carry-on baggage on domestic flights)<br />
         <br />
         <strong>Program B │ Makgeolli & Soju Making with Dinner</strong><br />
         A more immersive experience featuring glutinous rice makgeolli brewing and the process of soju distillation, along with six types of brewery-made liquors and dinner.<br />
@@ -586,7 +586,7 @@ const activities = [
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>No advance reservation is required. Discount coupons are available at the front desk.(Benefits may not be available once coupons run out.)</li>
+            <li>No advance reservation is required. Discount coupons are available at the front desk.(Benefits may not be available once coupons run out)</li>
             <li>Cannot be combined with other discounts or benefits.</li>
         </ul>
         `,
@@ -748,7 +748,7 @@ const activities = [
         `,
         information: `
         <p class="ref-bu-list">※ Location: 923, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Approx. 4 minutes by car from Playce Camp)<br />
+        (Approx. 4 minutes by car from Playce Camp)</p>
         <p class="ref-bu-list">※ For this program, you must travel individually to the program venue, not Playce Camp.</p>
         `,
         notice: `
@@ -825,9 +825,9 @@ const activities = [
         subtitle: 'Enjoy a yacht cruise and fishing on Gimnyeong’s emerald waters',
         description: `
         A special yacht tour set against the backdrop of the emerald Gimnyeong Windmill Village!<br />
-        Enjoy relaxing sailing while feeling the cool ocean breeze, and experience another charm of Jeju's sea through a 15–20 minute sea fishing session.<br />
+        Feel the cool sea breeze as you sail at a leisurely pace, then discover another side of Jeju’s waters with a sea fishing session.(Approx. 15 ~ 20 minutes)<br />
         <br />
-        Onboard, cup fruit, draft beer, beverages, and light snacks are provided. On lucky days, a special moment awaits where you might spot dolphins freely swimming in the Jeju ocean.<br />
+        Onboard, fruit cups, draft beer, beverages, and light snacks are provided. On lucky days, a special moment awaits where you might spot dolphins freely swimming in the Jeju ocean.<br />
         <br />
         Create unforgettable memories unique to Jeju amidst scenery where emerald waters meet majestic windmills.<br />
         <p class="ref-bu-list">※ Since dolphins are wild animals, sightings depend on daily maritime and weather conditions.</p>
@@ -859,7 +859,7 @@ const activities = [
         <p class="ref-bu-list">※ Minimum departure capacity is 10 passengers. If the minimum number is not met, the schedule may be canceled or departure time adjusted, in which case a 100% refund will be issued.</p>
         <p class="ref-bu-list">※ In case of severe weather on the day(rain, high waves, etc.) making operation difficult, cancellations will be processed.</p>
         <p class="ref-bu-list">※ Same-day time changes are allowed up to 2 hours prior to departure.</p>
-        <p class="ref-bu-list">※ Pets are allowed only for small dogs under 10kg. They must be kept in a cage or pet carrier during boarding.<br />
+        <p class="ref-bu-list">※ Only dogs weighing under 10 kg are allowed. They must be kept in a cage or pet carrier during boarding.<br />
         Please inform us in advance after booking if you plan to bring a pet.</p>
         <p class="ref-bu-list">※ Motion sickness medication is not provided on-site. If you are prone to motion sickness, please prepare and take it prior to departure.</p>
         `,
@@ -886,9 +886,8 @@ const activities = [
         title: '[Seongsan] Scuba Diving Experience',
         subtitle: 'Explore Seongsan’s underwater world year-round',
         description: `
-        Scuba diving can sometimes require physical and time energy depending on travel routes.<br />
-        The thrilling experience of diving into the sea while gazing at Seongsan Ilchulbong provides another layer of joy.<br />
-        Take on the challenge to experience the underwater world of Seongsan Ilchulbong and swim alongside marine life!
+        Explore Jeju’s beautiful underwater world year-round.<br />
+        Dive into the blue waters with Seongsan Ilchulbong in view, and enjoy memorable encounters with a variety of marine life.
         `,
         thumbnail: '/images/ko/activity/playcecamp/outdoor/out-scuba-diving-idx01.jpg',
         heroImage: [
@@ -910,7 +909,7 @@ const activities = [
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>Advance basis reservations are required.</li>
+            <li>Advance reservations are required.</li>
             <li>Guest discounts will be verified on-site on the day of participation via room key card or booking confirmation text message.</li>
             <li>This program is subject to change depending on organizer and host circumstances.</li>
             <li>Hosts may cancel participation if a participant is in an unfit condition(intoxication, excitement, hostile behavior, etc.).</li>
@@ -1131,7 +1130,7 @@ const activities = [
         <p class="ref-bu-list">※ A hands-on experience where you personally select all parts, scents, and colors to make your candle.</p>
         <p class="ref-bu-list">※ Duration is approx. 1 hour to 1 hour 30 minutes.</p>
         <p class="ref-bu-list">※ Crafted as a large 270ml capacity candle.</p>
-        <p class="ref-bu-list">※ Can also be made as a candle warmer compatible candle.</p>
+        <p class="ref-bu-list">※ You can also make a candle suitable for use with a candle warmer.</p>
         `,
         notice: `
         <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
@@ -1196,7 +1195,7 @@ const activities = [
         title: '[Seongsan] Private Tea Class',
         subtitle: 'Take a moment for yourself and enjoy the delicate aroma of tea',
         description: `
-        During this 30 minutes class, learn stories about tea, tea utensil instructions, and take time to comfortably enjoy tea.<br />
+        In this 30-minute class, you’ll hear stories about tea, learn how to use traditional tea utensils, and take time to relax and enjoy your tea.<br />
         After the class, the guide will step out, allowing you 60 minutes in a private space to fully experience your own tea time.<br />
         Explanations about tea and tea utensil manuals are provided, ensuring even first-timers can comfortably enjoy without pressure.
         `,
@@ -1219,7 +1218,7 @@ const activities = [
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Daily wear is not permitted when participating in this program; entry is allowed only after changing into yoga wear or sportswear.<br />
         Refunds are not possible if participation is prevented due to improper clothing.</p>
-        <p class="ref-bu-list">※ 1 tea per person is provided.(Please select tea type upon reservation.)</p>
+        <p class="ref-bu-list">※ One tea per person is included. Please choose your tea when booking.</p>
         <p class="ref-bu-list">※ Only 1 team per session can reserve.</p>
         `,
         notice: `
@@ -1364,7 +1363,7 @@ const activities = [
         `,
         notice: `
         <li>This program is conducted in Korean only.</li>
-		<li>Guests who fail to arrive without prior notice or arrive more than 10 minutes after the program starts may be considered a No-Show and may not be allowed to participate.</li>
+		<li>Guests who fail to arrive without prior notice or arrive more than 10 minutes after the program starts may be marked as no-shows and may not be allowed to participate.</li>
 		<li>The schedule and program details are subject to change depending on operational circumstances or the host's discretion.</li><br />
         <div class="common-txt">
             <p class="strong">[Cancellation/Refund Policy]</p>
@@ -1416,7 +1415,7 @@ const activities = [
         </ul> -->
         `,
         notice: `
-        <li>Advance basis reservations are required.</li>
+        <li>Advance reservations are required.</li>
         <li>Guest discounts will be verified on-site on the day of participation via room key card or booking confirmation text message.</li>
         <li>This program is subject to change depending on organizer and host circumstances.</li>
         <li>Hosts may cancel participation if a participant is in an unfit condition(intoxication, excitement, hostile behavior, etc.).</li>
