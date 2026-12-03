@@ -2,6 +2,7 @@ $(document).ready(function () {
 
     let mainImgSrc = "https://byeol-lee.github.io/static-assets/phoenix-html-generator/example.jpg";
     let mainImgName = "";
+    let lastPreviewHTML;
 
     let cardsData = [
         {
@@ -1048,7 +1049,7 @@ $(document).ready(function () {
 `.trim();
 
         const previewFrame = document.getElementById('preview-frame');
-        if (previewFrame) {
+        if (previewFrame && (generatedHTML !== lastPreviewHTML || !previewFrame.hasAttribute('srcdoc'))) {
             const cssHref = new URL('../css/package-renewal-cms.css', document.baseURI).href;
             const templateScriptHref = new URL('../js/package-renewal-html.js', document.baseURI).href;
             const mobileScrollHref = new URL('../js/mobile-scroll.js', document.baseURI).href;
@@ -1079,6 +1080,7 @@ $(document).ready(function () {
             <script nonce="${nonce}" src="${mobileScrollHref}"><\/script>
             </body>
             </html>`;
+            lastPreviewHTML = generatedHTML;
         }
 
         const fullSourceCode = `
