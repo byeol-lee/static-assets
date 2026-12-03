@@ -331,7 +331,7 @@ const activities = [
         priceGuest: `KRW 20,000`,
         information: `
         <p class="ref-bu-list">※ Location: 3F, 18 Ilchul-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Approx. 1 minute drive or 7 minute walk from Playce Camp)</p>
+        (Approx. 1 minute by car or 7 minutes on foot from Playce Camp)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Indoor sneakers are required.</p>
         <p class="ref-bu-list">※ Parking: Seongsan Health Subcenter(42, Goseongojo-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea)</p>
