@@ -1,8 +1,90 @@
 const activities = [
     {
+        program: 'private-perfume',
+        title: '[Jeju Airport] Private Perfume Class',
+        subtitle: 'Create your own perfume with around 100 premium fragrance ingredients',
+        description: `
+        Create a perfume that suits your style, personal taste, and the season using around 100 premium fragrance ingredients.<br />
+        With expert guidance, you can blend a one-of-a-kind scent.<br />
+        <br />
+        The class lasts approximately 90 minutes. Along with a 50 ml eau de parfum, you can make a 10 ml travel-size perfume as an exclusive benefit.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/4HIhWYIS4gUdH1qDGHyJ_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/4HIhWYIS4gUdH1qDGHyJ_1_',
+            '/api/editor/attach/view/default/2026/12/i9a0N6zHwXHIPBY0VEHK_1_',
+            '/api/editor/attach/view/default/2026/12/FWstLTFwA2IASaBo7L5J_1_',
+            '/api/editor/attach/view/default/2026/12/C5eLUrGhJC1sYLKpa60O_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: `
+        Regular Holidays: Every Thursday
+        `,
+        duration: `
+        12:00 ~ 19:00
+        `,
+        priceGeneral: `
+        1 person: KRW 60,000<br />
+        2 or more: KRW 55,000/person
+        `,
+        priceGuest: `
+        Make a 10 ml travel-size perfume
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 2F, 183 Jungang-ro, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 60 minutes by car from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Duration: Approx. 90 minutes</p>
+        <p class="ref-bu-list">※ Each private session is reserved for one group of up to 4 people.</p>
+        <p class="ref-bu-list">※ The class is open to high school students and older participants.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSfmbk67s6n7SVjr5NvT0uMXO6RSvbUl_prZrwfoZk8Bs4jZiA/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
+        program: 'sunrise-ride',
+        title: '[Seongsan] Sunrise Ride',
+        subtitle: 'Ride along the Seongsan coast and watch the sunrise from an oreum',
+        description: `
+        Set out on a morning bike ride to catch Jeju’s first rays of sunshine.<br />
+        Pedal through the dawn air and watch the sun rise over the sea.<br />
+        Start your day amid the quiet scenery of eastern Jeju.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/utGLG53TXTRxwOxfCpN8_1_',
+        heroImage: '/api/editor/attach/view/default/2026/12/utGLG53TXTRxwOxfCpN8_1_',
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        Departure between 05:00 and 07:00
+        `,
+        priceGeneral: `
+        KRW 50,000
+        `,
+        priceGuest: `
+        KRW 40,000
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 941-1 Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Duration: Approx. 120 minutes</p>
+        <p class="ref-bu-list">※ Includes: Electric bike rental, a guide, photography, and breakfast</p>
+        <p class="ref-bu-list">※ Please wear sneakers and comfortable clothes for walking.</p>
+        <p class="ref-bu-list">※ Bookings are open to guests aged 7 and older. Children under 130 cm may have difficulty riding, so a child bike trailer is available to rent.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSd4iBdiH-bq-6VIwaTRlRs1Fg3gu0PS3ipHERJWS1-9gGiY3g/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
         program: 'zarolo-museum',
-        title: 'Zarolo Museum',
-        subtitle: 'An indoor media art museum featuring glasses-free 3D and holographic experiences',
+        title: '[Jungmun] Zarolo Museum',
+        subtitle: 'Glasses-free 3D and holographic media art',
         description: `
         Discover Zarolo Museum, a unique art space in Jungmun, Jeju.<br />
         Original artworks and thoughtfully curated exhibitions offer an artistic experience away from the everyday.<br />
@@ -33,7 +115,7 @@ const activities = [
         priceGuest: `30% off(for up to 4 guests)`,
         information: `
         <p class="ref-bu-list">※ Location: Zarolo Museum, 227-20, Jungmungwangwang-ro, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 1 hour and 24 minutes drive from Phoenix Island)</p>
+        (Approx. 1 hour and 24 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
@@ -48,8 +130,8 @@ const activities = [
     },
     {
         program: 'secret-grass-tour',
-        title: 'Secret Silver Grass Tour',
-        subtitle: `A special opportunity to discover Jeju's hidden scenery and unwind both body and mind.`,
+        title: '[Pyoseon] Secret Silver Grass Tour',
+        subtitle: `Unwind among Jeju’s hidden silver grass fields`,
         description: `
         Enjoy the autumn scenery at Gasiri, a hidden silver grass destination in Jeju, explore a mysterious green tea field cave, and relax with a warm cup of green tea and a soothing foot bath.
         `,
@@ -65,7 +147,7 @@ const activities = [
         priceGuest: `KRW 45,000`,
         information: `
         <p class="ref-bu-list">※ Location: 23-20, Iljudong-ro 4120beon-gil, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 5-minute drive from Phoenix Island)</p>
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please meet at the address listed above. Your guide will then drive you or walk with you to the program venue.</p>
         <p class="ref-bu-list">※ Duration: Approx. 180 minutes</p>
         <p class="ref-bu-list">※ Includes: Gasiri silver grass field tour + cave exploration + a cup of green tea and foot bath</p>
@@ -78,8 +160,8 @@ const activities = [
     },
     {
         program: 'gomang-fishing',
-        title: 'Traditional Jeju Gomang Fishing',
-        subtitle: 'A unique ocean experience where you try Gomang fishing, a traditional fishing method of Jeju.',
+        title: '[Seongsan] Traditional Jeju Gomang Fishing',
+        subtitle: 'A unique sea fishing experience using a traditional Jeju technique',
         description: `
         Using a bamboo fishing rod, drop your fishing line into small holes between the rocks, known as "Gomang," and catch fish while discovering the traditional fishing lifestyle and charm of Jeju's coastal villages.
         `,
@@ -97,7 +179,7 @@ const activities = [
         KRW 40,000`,
         information: `
         <p class="ref-bu-list">※ Location: 23-20, Iljudong-ro 4120beon-gil, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 5-minute drive from Phoenix Island)</p>
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please meet at the address listed above. Your guide will then drive you or walk with you to the program venue.</p>
         <p class="ref-bu-list">※ Duration: Approx. 180 minutes</p>
         <p class="ref-bu-list">※ Includes: Local guide + bamboo fishing rod</p>
@@ -110,8 +192,8 @@ const activities = [
     },
     {
         program: 'scent-lab',
-        title: 'Scent Lab',
-        subtitle: 'A fragrance-making experience where you discover your signature scent and create your own 30 ml perfume.',
+        title: '[Pyoseon] Scent Lab',
+        subtitle: 'A signature perfume that reflects your style and personal taste',
         description: `
         Discover the scents that suit you through an in-house scent preference app, then blend different scents to create your own perfume.<br />
         Explore your personal scent preferences and create a one-of-a-kind 30 ml perfume.
@@ -133,9 +215,9 @@ const activities = [
         `,
         information: `
         <p class="ref-bu-list">※ Location: 41, Tosanjungang-ro 49beon-gil, Pyoseon-myeon, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 30-minute drive from Phoenix Island)</p>
+        (Approx. 30 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Duration: Approx. 60 minutes(including a 4-minute scent preference test)</p>
+        <p class="ref-bu-list">※ Duration: Approx. 60 minutes(including a scent preference test that takes 4 minutes)</p>
         <p class="ref-bu-list">※ Discover scents suited to your preferences from 7 scent families and 67 ingredients.</p>
         <p class="ref-bu-list">※ Select 5 ingredients based on your test results to create your own perfume.</p>
         <p class="ref-bu-list">※ Your finished perfume is provided in a 30 ml bottle.</p>
@@ -147,8 +229,8 @@ const activities = [
     },
     {
         program: 'water-singing-bowl',
-        title: 'Water Singing Bowl',
-        subtitle: 'A program where you experience the gentle vibrations and waves of singing bowls on water and relax your body.',
+        title: '[Seongsan] Water Singing Bowl',
+        subtitle: 'Relax deeply to the gentle vibrations of singing bowls on water',
         description: `
         A program where you experience the gentle vibrations and waves of singing bowls on water, relax your body, and find peace of mind.<br />
         Let your body float on calm water, feel the vibrations of the singing bowls, release muscle tension, and enjoy deep relaxation.
@@ -167,7 +249,7 @@ const activities = [
         priceGuest: `KRW 60,000`,
         information: `
         <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 8-minute drive from Phoenix Island)</p>
+        (Approx. 8 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Duration: 50 minutes</p>
         <p class="ref-bu-list">※ Please bring comfortable clothing(swimwear or clothes suitable for getting wet) or your own towel.</p>
@@ -184,8 +266,8 @@ const activities = [
     },
     {
         program: 'buddy-ride',
-        title: 'Buddy Ride',
-        subtitle: 'An electric bike tour exploring the beautiful nature and hidden alleys of eastern Jeju.',
+        title: '[Seongsan] Buddy Ride',
+        subtitle: 'Discover eastern Jeju’s hidden scenery on an electric bike',
         description: `
         Ride at a leisurely pace through Jeju’s scenic landscapes of coastline, grasslands, and volcanic hills.<br />
         Enjoy a variety of views along routes ranging from flat coastal roads to challenging uphill trails.
@@ -206,7 +288,7 @@ const activities = [
         `,
         information: `
         <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 8-minute drive from Phoenix Island)</p>
+        (Approx. 3 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Electric bikes are heavier and faster than regular bicycles, so children under 130 cm tall may have difficulty riding them.</p>
         <p class="ref-bu-list">※ Children can join the tour in a provided child trailer. Please take this into consideration before booking.</p>
@@ -224,8 +306,8 @@ const activities = [
     },
     {
         program: 'aquaplanet',
-        title: 'Aqua Planet',
-        subtitle: 'A World-Class Aquarium Showcasing Jeju',
+        title: '[Seongsan] Aqua Planet',
+        subtitle: 'A world-class aquarium showcasing Jeju’s marine life',
         description: `
         Discover Aqua Planet Jeju, a unique marine space that brings the beauty of Jeju’s ocean to life.<br />
         Get up close with a wide variety of marine life in the massive aquarium tanks.<br />
@@ -252,7 +334,7 @@ const activities = [
         priceGuest: `20% off`,
         information: `
         <p class="ref-bu-list">※ Location: 95, Seopjikoji-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 1-minute drive from Phoenix Island)</p>
+        (Approx. 1 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
@@ -267,8 +349,8 @@ const activities = [
     },
     {
         program: 'snoopygarden',
-        title: 'Snoopy Garden',
-        subtitle: 'A Special Place to Meet the Peanuts Friends in Jeju’s Nature',
+        title: '[Gujwa] Snoopy Garden',
+        subtitle: 'Meet the Peanuts characters amid Jeju’s natural scenery',
         description: `
         Discover Snoopy Garden, a special place where you can meet the Peanuts friends surrounded by the nature of Jeju.<br />
         Explore a variety of themed spaces featuring beloved characters such as Snoopy and Charlie Brown.<br />
@@ -287,8 +369,8 @@ const activities = [
         category: 'REST',
         date: ``,
         duration: `
-        Summer Season(April - September): 09:00 ~ 19:00(Last admission 18:00)<br />
-        Winter Season(October - March): 09:00 ~ 18:00(Last admission 17:00)
+        Summer Season(April ~ September): 09:00 ~ 19:00(Last admission 18:00)<br />
+        Winter Season(October ~ March): 09:00 ~ 18:00(Last admission 17:00)
         `,
         priceGeneral: `
         Adults KRW 19,000<br />
@@ -298,12 +380,12 @@ const activities = [
         priceGuest: `20% off`,
         information: `
         <p class="ref-bu-list">※ Location: 916, Geumbaekjo-ro, Gujwa-eup, Jeju-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 20-minute drive from Phoenix Island)</p>
+        (Approx. 20 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>No advance reservation is required. Discount coupons are available at the front desk.(Benefits may not be available once coupons run out.)</li>
+            <li>No advance reservation is required. Discount coupons are available at the front desk.(Benefits may not be available once coupons run out)</li>
             <li>Cannot be combined with other discounts or benefits.</li>
         </ul>
         `,
@@ -313,8 +395,8 @@ const activities = [
     },
     {
         program: 'traveler-pt',
-        title: 'Traveler PT',
-        subtitle: 'Professional personal training classes led directly by the gym owner, focusing on proper weight training',
+        title: '[Seongsan] Traveler PT',
+        subtitle: 'One-on-one weight training with a professional trainer',
         description: `
         How about working out on the Stairway to Heaven with Seongsan Ilchulbong in view?<br />
         <br />
@@ -337,15 +419,15 @@ const activities = [
         priceGeneral: `KRW 29,000`,
         priceGuest: `KRW 20,000`,
         information: `
-        <p class="ref-bu-list">※ Location: 3F, 18 Ilchul-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-        (Takes approx. 5 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 3F, 18 Ilchul-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Indoor sneakers are required.</p>
         <p class="ref-bu-list">※ Parking: Seongsan Health Subcenter(42, Goseongojo-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea)</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>Your reservation will be confirmed once payment is completed after the reservation is confirmed.</li>
+            <li>Your reservation will be confirmed once payment for the activity is complete.</li>
         </ul>
         `,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdUouyKsSC2mcsx2Toy0Wr9KVSGW5yyWraL00VuzT2J4UJTzQ/viewform?usp=publish-editor',
@@ -354,8 +436,8 @@ const activities = [
     },
     {
         program: 'jeju-snap',
-        title: 'One Frame in Jeju, Emotional Snap',
-        subtitle: 'Choose your favorite setting - a charming photo studio, Jeju stone walls, or the sea - and capture your special moments in photos.',
+        title: '[Seongsan] One Frame in Jeju, Emotional Snap',
+        subtitle: 'Capture special moments in photos that reflect the spirit of Jeju',
         description: `
         Capture special moments filled with the unique charm of Jeju.<br />
         <br />
@@ -375,7 +457,7 @@ const activities = [
         ],
         tags: ['REST', 'HEALING'],
         category: 'REST',
-        date: `Open daily(Closed Wednesdays)`,
+        date: `Open daily except Wednesdays`,
         duration: `11:00 ~ 17:00`,
         priceGeneral: `
         1-2 people: KRW 25,000<br />
@@ -388,7 +470,7 @@ const activities = [
         priceGuest: `KRW 5,000 off the regular rate`,
         information: `
         <p class="ref-bu-list">※ Location: Kkulkkuk Photo Studio, 941, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
-        (Takes approx. 3 minutes by drive from Phoenix Island)</p>
+        (Approx. 3 minute walk from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         <p class="ref-bu-list">※ Each person will receive one 4×6 postcard-size print from the photo shoot.</p>
         <p class="ref-bu-list">※ On-location shoots are available at nearby attractions, including Seongsan Ilchulbong and Seopjikoji, with no limit on the number of participants<br />
@@ -406,11 +488,11 @@ const activities = [
     },
     {
         program: 'arte-kids-park',
-        title: 'Arte Kids Park Jeju',
-        subtitle: 'A fun-filled world of play surrounded by nature',
+        title: '[Aewol] Arte Kids Park Jeju',
+        subtitle: 'Immersive media art brought to life through light and sound',
         description: `
         An interactive media art playground presented by ARTE MUSEUM, which has welcomed more than 10 million visitors worldwide.<br />
-        Featuring play areas where children can run and play freely, media art exhibitions, and programs for the whole family.
+        The park features areas where children can run and play freely, media art exhibitions, and programs for the whole family.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/09/0qZpFDMh8hVwh5D6NtZb_1_',
         heroImage: [
@@ -426,18 +508,18 @@ const activities = [
         duration: `10:00 ~ 19:00`,
         priceGeneral: `
         Weekdays: KRW 25,000/Weekends & Holidays: KRW 30,000<br />
-        2-hour pass(12 months ~ Age 13)
+        2-hour pass(ages 12 months ~ 13 years)
         `,
         priceGuest: `20% off`,
         information: `
-        <p class="ref-bu-list">※ Location: 929 Wolgak-ro, Aewol-eup, Jeju-si, Jeju<br />
-        (Takes approx. 1 hour 20 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 929 Wolgak-ro, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 1 hour 20 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
             <li>Available without prior reservation. Discount coupons are available at the front desk.</li>
-            <li>Applicable to up to 4 persons. Cannot be combined with other discounts or benefits.</li>
+            <li>The discount applies to up to 4 people. Cannot be combined with other discounts or benefits.</li>
             <li>Valid only at ARTE Kids Park Jeju.</li>
         </ul>
         `,
@@ -447,8 +529,8 @@ const activities = [
     },
     {
         program: 'arte-museum',
-        title: 'Arte Museum Jeju',
-        subtitle: 'Korea’s largest immersive media art exhibition',
+        title: '[Aewol] Arte Museum Jeju',
+        subtitle: 'Immersive media art brought to life through light and sound',
         description: `
         Korea’s largest immersive media art exhibition, expressing the unique essence of Jeju through light, sound, and scent.<br />
         Explore 16 diverse media art installations across a spacious 1,400-pyeong exhibition space and experience the overwhelming immersion unique to Arte Museum.
@@ -465,14 +547,14 @@ const activities = [
         date: ``,
         duration: `10:00 ~ 20:00(Last admission at 19:00)`,
         priceGeneral: `
-        Adults (Born 1963 - 2007) KRW 18,000<br />
-        Youth (Born 2008 - 2013) KRW 14,000<br />
-        Children (Born 2014 - 2019) KRW 11,000
+        Adults (Born 1963 ~ 2007) KRW 18,000<br />
+        Youth (Born 2008 ~ 2013) KRW 14,000<br />
+        Children (Born 2014 ~ 2019) KRW 11,000
         `,
         priceGuest: `20% off`,
         information: `
-        <p class="ref-bu-list">※ Location: 478, Eorimbi-ro, Aewol-eup, Jeju-si, Jeju<br />
-        (Takes approx. 1 hour 20-minute drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 478, Eorimbi-ro, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 1 hour 20 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
@@ -488,8 +570,8 @@ const activities = [
     },
     {
         program: 'starlight-oreum',
-        title: 'Starlight Oreum Tour',
-        subtitle: 'A chance to experience Jeju’s night sky up close',
+        title: '[Seongsan] Starlight Oreum Tour',
+        subtitle: 'Experience Jeju at night under a sky full of stars',
         description: `
         A nighttime trekking program where you hike up an oreum with a professional guide and admire the stars filling the night sky.<br />
         Based on the weather and stargazing conditions of the day, a suitable oreum in eastern Jeju will be selected for the tour.<br />
@@ -509,12 +591,12 @@ const activities = [
         priceGeneral: `KRW 50,000`,
         priceGuest: `KRW 40,000`,
         information: `
+        <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 8 minutes by car from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Please meet at the address listed above. Your guide will then drive you or walk with you to the program venue.</p>
         <p class="ref-bu-list">※ Duration: Approx. 120 minutes</p>
         <p class="ref-bu-list">※ Detailed operating hours will be provided upon confirmation of the reservation, depending on the conditions of the day.</p>
         <p class="ref-bu-list">※ The most suitable oreum will be selected based on the weather and conditions on the day.</p>
-        <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju<br />
-        (Takes approx. 8-minute drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Please meet at the address listed above. Your guide will then drive you or walk with you to the program venue.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
@@ -534,8 +616,8 @@ const activities = [
     },
     {
         program: 'forest-experience',
-        title: 'Jeju Forest Experience',
-        subtitle: 'A guided forest experience exploring the hidden stories of Jeju’s nature and ecosystem',
+        title: '[Jocheon/Gujwa] Jeju Forest Experience',
+        subtitle: 'Discover the stories of Jeju’s natural world on a guided forest walk',
         description: `
         Take a walk along Green Forest Jigri or Saryeoni Forest Path with a professional forest guide and discover the stories hidden within Jeju’s nature.<br />
         Enjoy the fresh air while learning about Jeju’s ecosystem and the fascinating stories found throughout its forests.
@@ -577,16 +659,16 @@ const activities = [
     },
     {
         program: 'yacht-tour',
-        title: 'Yacht Tour in Gimnyeong',
-        subtitle: 'Thrilling ocean fishing experience, and if you are lucky, a special moment meeting wild dolphins!',
+        title: '[Gimnyeong] Yacht Tour in Gimnyeong',
+        subtitle: 'Enjoy a yacht cruise and fishing on Gimnyeong’s emerald waters',
         description: `
-        A special yacht tour set against the backdrop of the emerald sea and wind turbine village in Gimnyeong!<br />
-        Feel the cool sea breeze while enjoying a relaxing sail, and experience another side of Jeju's ocean charm with a 15–20 minute sea fishing session.<br />
+        A special yacht tour set against the backdrop of the emerald Gimnyeong Windmill Village!<br />
+        Feel the cool sea breeze as you sail at a leisurely pace, then discover another side of Jeju’s waters with a sea fishing session.(Approx. 15 ~ 20 minutes)<br />
         <br />
-        Onboard, cup fruits, draft beer, beverages, and light snacks are provided. On lucky days, you might even encounter wild dolphins freely swimming in the Jeju sea.<br />
+        Onboard, fruit cups, draft beer, beverages, and light snacks are provided. On lucky days, a special moment awaits where you might spot dolphins freely swimming in the Jeju ocean.<br />
         <br />
-        Create unforgettable memories unique to Jeju amidst emerald waters and wind turbines unfolding before your eyes.<br />
-        <p class="ref-bu-list">※ Dolphins are wild animals, so their appearance depends on the sea and weather conditions of the day.</p>
+        Create unforgettable memories unique to Jeju amidst scenery where emerald waters meet majestic windmills.<br />
+        <p class="ref-bu-list">※ Since dolphins are wild animals, sightings depend on daily maritime and weather conditions.</p>
         `,
         thumbnail: '/api/editor/attach/view/default/2026/07/R94gh4KtRoEE2zK33I0I_1_',
         heroImage: [
@@ -596,7 +678,7 @@ const activities = [
         ],
         tags: ['REST', 'HEALING'],
         category: 'REST',
-        date: '',
+        date: 'Daily',
         duration: '10:00 ~ 17:00',
         priceGeneral: `
 		Adults KRW 60,000<br />
@@ -607,29 +689,29 @@ const activities = [
 		Children: KRW 33,000
 		`,
         information: `
-        <p class="ref-bu-list">※ Location: 229-16 Gujwahaean-ro, Gujwa-eup, Jeju-si, Jeju-do<br />
-        (Takes approx. 35 minutes by drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Children: Ages 37 months–13 years</p>
+        <p class="ref-bu-list">※ Location: 229-16, Gujwahaean-ro, Gujwa-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 35 minutes by car from Phoenix Island)</p>
+		<p class="ref-bu-list">※ Children: Ages 37 months–13 years</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Please arrive 20 minutes prior to departure for smooth boarding.</p>
-        <p class="ref-bu-list">※ Minimum passenger count for departure is 10 people. If the minimum is not met, the schedule may be canceled or the departure time changed, in which case a 100% refund will be issued.</p>
-        <p class="ref-bu-list">※ If operation is difficult due to bad weather(rain, high waves, etc.) on the day, it will be canceled.</p>
-        <p class="ref-bu-list">※ Same-day time changes are permitted up to 2 hours before departure.</p>
-        <p class="ref-bu-list">※ Pets under 10kg(small dogs only) are allowed onboard. They must be kept inside a carrier or pet bag.<br />
-        Please notify us in advance regarding your pet after booking.</p>
+        <p class="ref-bu-list">※ Please arrive 20 minutes before departure for smooth boarding.</p>
+        <p class="ref-bu-list">※ Minimum departure capacity is 10 passengers. If the minimum number is not met, the schedule may be canceled or departure time adjusted, in which case a 100% refund will be issued.</p>
+        <p class="ref-bu-list">※ In case of severe weather on the day(rain, high waves, etc.) making operation difficult, cancellations will be processed.</p>
+        <p class="ref-bu-list">※ Same-day time changes are allowed up to 2 hours prior to departure.</p>
+        <p class="ref-bu-list">※ Only dogs weighing under 10 kg are allowed. They must be kept in a cage or pet carrier during boarding.<br />
+        Please inform us in advance after booking if you plan to bring a pet.</p>
         <p class="ref-bu-list">※ Motion sickness medication is not provided on-site. If you are prone to motion sickness, please prepare and take it prior to departure.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-            <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+            <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+            <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
             <div class="common-txt">
-                <p class="strong">[Cancellation / Refund Policy]</p>
+                <p class="strong">[Cancellation/Refund Policy]</p>
                 <ul class="dot-bu-list">
-                    <li>Same-day time changes are allowed up to 2 hours before departure.</li>
-                    <li>Cancellation 1 day prior to the date of use: 20% cancellation fee.</li>
-                    <li>Same-day cancellation: 50% cancellation fee.</li>
-                    <li>Cancellations due to severe weather or vendor circumstances: 100% full refund.</li>
+                    <li>Same-day time changes are permitted up to 2 hours before departure.</li>
+                    <li>Cancellation 1 day before the date of use: A 20% cancellation fee of the total payment will apply.</li>
+                    <li>Cancellation on the day of use: A 50% cancellation fee of the total payment will apply.</li>
+                    <li>Cancellations due to severe weather or vendor circumstances: Full refund.</li>
                 </ul>
             </div>
         </ul>
@@ -639,8 +721,8 @@ const activities = [
     },
     {
         program: 'fitness-day-pass',
-        title: 'Fitness Day Pass',
-        subtitle: 'An unmanned gym equipped with the most extensive range of machines in Seongsan',
+        title: '[Seongsan] Fitness Day Pass',
+        subtitle: 'An unstaffed gym with the widest selection of exercise machines in Seongsan',
         description: `
         Seongsan Gym is a premium, standalone fitness center located on the first floor, offering the largest fitness space in Seongsan.<br />
         Equipped with a wide range of machines, it is ideal for everyone from those who enjoy weight training to those looking for a structured workout,<br />
@@ -664,14 +746,14 @@ const activities = [
         priceGeneral: `KRW 20,000`,
         priceGuest: `KRW 15,000`,
         information: `
-        <p class="ref-bu-list">※ Location: 1F, 31, Seongsanjungang-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-        (Takes approx. 8-minute drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 1F, 31, Seongsanjungang-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 8 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ This gym operates 24 hours a day with an unmanned system and does not have separate shower facilities.</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>No advance reservation is required. Guests can receive exclusive benefits by presenting proof of their stay at Phoenix Island.</li>
+            <li>No advance reservation is required. Present proof of your stay at Playce Camp when you visit to receive exclusive guest benefits.</li>
             <li>Free parking</li>
         </ul>
         `,
@@ -681,8 +763,8 @@ const activities = [
     },
     {
         program: 'makgeolli-making',
-        title: 'Makgeolli Brewing & Traditional Liquor Tasting',
-        subtitle: 'Make your own glutinous rice makgeolli and enjoy a tasting of a variety of traditional liquors.',
+        title: '[Gujwa] Makgeolli Brewing & Traditional Liquor Tasting',
+        subtitle: 'Brew your own glutinous rice makgeolli and sample a variety of traditional Korean drinks',
         description: `
 		Learn about Korean traditional liquor and experience the art of making your own glutinous rice makgeolli.<br />
 		In collaboration with Suldoga Jeju Badang, a local Jeju brewery known for Kiwi Sul, Malgeun Badang, and Hanbadang, learn how makgeolli is made and craft your very own glutinous rice makgeolli.<br />
@@ -690,7 +772,7 @@ const activities = [
         <br />
         <strong>Program A │ Glutinous Rice Makgeolli Making & Traditional Liquor Tasting</strong><br />
         A light introduction to Korean traditional liquor, where you can make your own glutinous rice makgeolli and taste six different brewery-made liquors.<br />
-        Take home your homemade makgeolli and a cotton wrapping cloth.(Permitted in carry-on baggage on domestic flights.)<br />
+        Take home your homemade makgeolli and a cotton wrapping cloth.(Permitted in carry-on baggage on domestic flights)<br />
         <br />
         <strong>Program B │ Makgeolli & Soju Making with Dinner</strong><br />
         A more immersive experience featuring glutinous rice makgeolli brewing and the process of soju distillation, along with six types of brewery-made liquors and dinner.<br />
@@ -721,8 +803,8 @@ const activities = [
         B: KRW 52,000/person
         `,
         information: `
-        <p class="ref-bu-list">※ Location: 1F, 27 Handong-ro, Gujwa-eup, Jeju-si, Jeju<br />
-        (Takes approx. 25 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 1F, 27 Handong-ro, Gujwa-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 25 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
@@ -743,8 +825,8 @@ const activities = [
     },
     {
         program: 'wing-surfing',
-        title: 'Wing Surfing',
-        subtitle: 'Master the art of wing foiling along Jeju’s beautiful coast.',
+        title: '[Seongsan] Wing Surfing',
+        subtitle: 'Ride the wind and waves with wing foiling',
         description: `
         Enjoy a private wing foiling lesson in the waters of Jeju.<br />
         Whether you're a beginner or looking to improve your skills, each 2-hour lesson is tailored to your experience level, with all necessary equipment provided.<br />
@@ -761,16 +843,16 @@ const activities = [
         duration: '09:00 ~ 18:00',
         priceGeneral: `
         KRW 150,000<br />
-        (2 Hour/Equipment rental included)
+        (2 hours/equipment rental included)
         `,
         priceGuest: `
         KRW 135,000<br />
-        (2 Hour/Equipment rental included)
+        (2 hours/equipment rental included)
         `,
         information: `
-        <p class="ref-bu-list">※ Location: 923, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-        (Takes approx. 4 minutes by drive from Phoenix Island)
-        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Location: 923, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 4 minutes by car from Phoenix Island)</p>
+        <p class="ref-bu-list">※ For this program, you must travel individually to the program venue, not Playce Camp.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
@@ -781,7 +863,7 @@ const activities = [
                 <ul class="dot-bu-list">
                     <li>Cancellation 1 day prior to the date of use: A cancellation fee of 50% of the payment amount will be charged.</li>
                     <li>Same-day cancellation: A cancellation fee of 100% of the payment amount will be charged.</li>
-                    <li>Cancellations due to severe weather conditions or vendor circumstances: 100% full refund.</li>
+                    <li>Cancellations due to severe weather conditions or vendor circumstances: Full refund.</li>
                 </ul>
             </div>
         </ul>
@@ -791,15 +873,15 @@ const activities = [
     },
     {
         program: 'kitesurfing',
-        title: 'Kitesurfing',
-        subtitle: 'A special activity riding the wind and speeding across the sea!',
+        title: '[Seongsan] Kitesurfing',
+        subtitle: 'Feel the thrill of speeding across Jeju’s waters powered by the wind',
         description: `
-        A special ocean sport where you can fully experience Jeju's blue sea and refreshing breeze.<br />
-        From one-day lessons for beginners led by IKO(International Kiteboarding Organization) certified instructors to 1-hour lessons for riders with basic skills, you can choose a program that suits your level.<br />
+        A special marine sport where you can fully experience Jeju's blue ocean and refreshing breeze.<br />
+        Led by IKO (International Kiteboarding Organization) certified instructors, you can choose a program suited to your skill level—from a one-day lesson for beginners to a 1-hour lesson for experienced riders.<br />
         <br />
-        The one-day lesson follows a step-by-step process under systematic professional instruction—covering safety training, equipment usage, kite control, and ocean practice—allowing beginners to comfortably learn the basics of kitesurfing.<br />
+        The One-Day Lesson takes place step-by-step under systematic guidance from professional instructors, covering safety education, equipment usage, kite manipulation, and ocean practice, allowing beginners to learn the basics of kitesurfing comfortably.<br />
         <br />
-        The 1-hour lesson is designed for participants with basic kite control skills, helping them refine their riding techniques and enjoy a more dynamic, free kitesurfing experience.
+        The 1-Hour Lesson is designed for participants capable of basic kite control, helping them refine riding techniques for a more dynamic and free kitesurfing experience.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/07/M16op1Os106QrWBpwss4_1_',
         heroImage: [
@@ -808,31 +890,31 @@ const activities = [
         ],
         tags: ['REST', 'HEALING'],
         category: 'REST',
-        date: '',
+        date: 'Daily',
         duration: '09:00 ~ 18:00',
         priceGeneral: `
-        One-day KRW 325,000(Equipment rental included)<br />
-        1 Hour KRW 100,000(Equipment rental excluded)
+        One-Day KRW 325,000(Equipment rental included)<br />
+        1 Hour KRW 100,000(Equipment rental separate)
         `,
         priceGuest: `
-        One-day KRW 292,500(Equipment rental included)<br />
-        1 Hour KRW 90,000(Equipment rental excluded)
+        One-Day KRW 292,500(Equipment rental included)<br />
+        1 Hour KRW 90,000(Equipment rental separate)
         `,
         information: `
-        <p class="ref-bu-list">※ Location: 923 Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-      (Takes approx. 4 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 923, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 4 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-            <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+            <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+            <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
             <div class="common-txt">
-                <p class="strong">[Cancellation / Refund Policy]</p>
+                <p class="strong">[Cancellation/Refund Policy]</p>
                 <ul class="dot-bu-list">
-                    <li>Cancellation 1 day prior to the date of use: A cancellation fee of 50% of the payment amount will be charged.</li>
-                    <li>Same-day cancellation: A cancellation fee of 100% of the payment amount will be charged.</li>
-                    <li>Cancellations due to severe weather conditions or vendor circumstances: 100% full refund.</li>
+                    <li>Cancellation 1 day before the date of use: A 50% cancellation fee of the total payment will apply.</li>
+                    <li>Cancellation on the day of use: A 100% cancellation fee of the total payment will apply.</li>
+                    <li>Cancellations due to severe weather or vendor circumstances: Full refund.</li>
                 </ul>
             </div>
         </ul>
@@ -842,12 +924,11 @@ const activities = [
     },
     {
         program: 'scuba-diving',
-        title: 'Scuba Diving Experience',
-        subtitle: 'A thrilling dive into the sea while looking at Seongsan Ilchulbong',
+        title: '[Seongsan] Scuba Diving Experience',
+        subtitle: 'Explore Seongsan’s underwater world year-round',
         description: `
-        Scuba diving often involves physical and temporal energy consumption that can sometimes feel unnecessary depending on the itinerary.<br />
-        Diving into the sea while taking in the view of Seongsan Ilchulbong provides a unique thrill and joy.<br />
-        Take on the challenge to experience the underwater world of Seongsan Ilchulbong and swim alongside marine life!
+        Explore Jeju’s beautiful underwater world year-round.<br />
+        Dive into the blue waters with Seongsan Ilchulbong in view, and enjoy memorable encounters with a variety of marine life.
         `,
         thumbnail: '/images/ko/activity/playcecamp/outdoor/out-scuba-diving-idx01.jpg',
         heroImage: [
@@ -857,32 +938,32 @@ const activities = [
         ],
         tags: ['REST', 'HEALING'],
         category: 'REST',
-        date: '',
-        duration: '09:00, 11:00, 14:00, 15:30(2 Hours)',
+        date: 'Daily',
+        duration: '09:00, 11:00, 14:00, 15:30(2 hours)',
         priceGeneral: 'KRW 150,000',
         priceGuest: 'KRW 69,000',
         information: `
-        <p class="ref-bu-list">※ Location: Seongsan Scuba, 143-4 Seongsan-ri, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-      (Takes approx. 10 minutes by drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Provided items: Skin scuba diving equipment, towel, shower amenities(shampoo, conditioner, body wash, soap), full shower facilities</p>
-        <p class="ref-bu-list">※ Personal items to bring: Beachwear(rashguard top/bottom or water park shorts/swimsuit), personal toiletries, extra change of clothes</p>
+        <p class="ref-bu-list">※ Location: Seongsan Scuba, 143-4, Seongsan-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 10 minutes by car from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Provided items: Skin scuba diving gear, towel, shower amenities(shampoo, conditioner, body wash, soap), full shower facility access</p>
+        <p class="ref-bu-list">※ Personal items to bring: Beachwear(rashguard top/bottom or water park shorts or swimsuit), personal toiletries, extra clothes</p>
         `,
         notice: `
         <ul class="dot-bu-list">
-            <li>Activity programs operate on an advance reservation basis.</li>
-            <li>Guest discounts will be verified on-site on the day of participation using your room key card or reservation confirmation text message.</li>
-            <li>This program is subject to change depending on the host's or organizer's circumstances.</li>
-            <li>If a participant is unfit to participate(e.g., intoxicated, overly excited, threatening), the host may cancel the program.</li>
-            <li>Bookings made between 21:00 the day before and 08:00 on the day of use may be subject to change or cancellation depending on reservation status and weather conditions.</li>
-            <li>Programs may be canceled on the day due to weather conditions; individual notifications will be sent 2 hours before departure with a 100% refund.</li> <br />
+            <li>Advance reservations are required.</li>
+            <li>Guest discounts will be verified on-site on the day of participation via room key card or booking confirmation text message.</li>
+            <li>This program is subject to change depending on organizer and host circumstances.</li>
+            <li>Hosts may cancel participation if a participant is in an unfit condition(intoxication, excitement, hostile behavior, etc.).</li>
+            <li>Bookings made between 21:00 the previous day and 08:00 on the day of use, or same-day bookings, may be changed or canceled based on reservation status and weather conditions.</li>
+            <li>Programs may be canceled on the day depending on weather conditions; individual notifications will be sent 2 hours before departure with a 100% refund.</li> <br />
             <div class="common-txt">
-                <p class="strong">[Cancellation / Refund Policy]</p>
+                <p class="strong">[Cancellation/Refund Policy]</p>
                 <ul class="dot-bu-list">
                     <li>Up to 4 days prior to use: No cancellation fee</li>
-                    <li>3 days prior: 10% cancellation fee</li>
-                    <li>2 days prior: 30% cancellation fee</li>
-                    <li>1 day prior: 50% cancellation fee</li>
-                    <li>Same-day No-Show: 100% cancellation fee</li>
+                    <li>3 days prior to use: A 10% cancellation fee applies</li>
+                    <li>2 days prior to use: A 30% cancellation fee applies</li>
+                    <li>1 day prior to use: A 50% cancellation fee applies</li>
+                    <li>Day-of No-Show: A 100% cancellation fee applies</li>
                 </ul>
             </div>
         </ul>
@@ -892,13 +973,13 @@ const activities = [
     },
     {
         program: 'surfing-class',
-        title: 'Surfing Class',
-        subtitle: 'Fun Jeju surfing experience even for first-timers',
+        title: '[Seongsan] Surfing Class',
+        subtitle: 'Enjoy Jeju’s waves, even if it’s your first time surfing',
         description: `
-        Experience thrilling surfing moments on the blue waters of Jeju.<br />
-        Structured lessons with professional instructors make it easy for beginners to enjoy without pressure,<br />
-        and program reservation includes everything from lessons to wetsuit rental and shower facilities, so you can just show up light.<br />
-        Feel Jeju's wind and waves with your whole body and create the coolest moment of your trip.
+        Experience thrilling surfing moments on Jeju's clear blue sea.<br />
+        Systematic instruction with professional coaches allows even first-timers to enjoy surfing without pressure.<br />
+        When booking, everything from instruction to wetsuit rental and shower facilities is included, so you can join empty-handed.<br />
+        Feel Jeju's wind and waves with your whole body and create the coolest moments of your trip.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/2Hs9YcmBYS3a3VJSDTQA_1_',
         heroImage: [
@@ -911,28 +992,28 @@ const activities = [
         date: '',
         duration: '10:00 ~ 17:00',
         priceGeneral: `
-        Experience Lesson(1 Hour): KRW 50,000<br />
-        Beginner Lesson(1 Hour 30 Mins + Unlimited Free Surfing): KRW 60,000
+        Trial Lesson(1 Hour): KRW 50,000<br />
+        Beginner Lesson(1 hour 30 mins + Unlimited free surfing): KRW 60,000
         `,
         priceGuest: `
-        Experience Lesson(1 Hour): KRW 50,000<br />
-        Beginner Lesson(1 Hour 30 Mins + Unlimited Free Surfing): KRW 60,000
+        Trial Lesson(1 Hour): KRW 50,000<br />
+        Beginner Lesson(1 hour 30 mins + Unlimited free surfing): KRW 60,000
         `,
         information: `
-        <p class="ref-bu-list">※ Guest Benefit: Welcome drink provided(Coffee or Beverage)</p>
-        <p class="ref-bu-list">※ Location: 945 Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 5 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Hotel Guest Benefit: Welcome drink provided(coffee or beverage)</p>
+        <p class="ref-bu-list">※ Location: 945, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Photos taken during class may be used for promotional content. If you do not wish to be photographed or have photos used, please inform us prior to class.</p>
-        <p class="ref-bu-list">※ Free parking is available in front of the venue.</p>
+        <p class="ref-bu-list">※ Photos taken during class may be used for future promotional content. If you do not wish to be photographed or have images used, please inform us before class starts.</p>
+        <p class="ref-bu-list">※ Free parking is available in front of the shop.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -942,11 +1023,11 @@ const activities = [
     },
     {
         program: 'keyring-diy',
-        title: 'Keyring DIY',
-        subtitle: 'Special acrylic keyrings made with Jeju-inspired designs',
+        title: '[Seongsan] Keyring DIY',
+        subtitle: 'Make your own acrylic keyring with a Jeju-inspired design',
         description: `
-        Create your own keyring imbued with Jeju's unique colors and vibes.<br />
-        Complete a special piece by adding your personal taste and colors to various Jeju-themed designs, such as Hallabong tangerines, Jeju horses, Mt. Halla, seashells, and camellia flowers.
+        Capture the colors and vibes of Jeju to craft a keyring infused with your travel memories.<br />
+        Add your own taste and colors onto various Jeju-themed designs such as Hallabong tangerines, Jeju horses, Mt. Halla, seashells, and camellia flowers to complete a special piece.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/XsdrBaCiUeOwzSKXtZyB_1_',
         heroImage: '/api/editor/attach/view/default/2026/06/XsdrBaCiUeOwzSKXtZyB_1_',
@@ -957,20 +1038,20 @@ const activities = [
         priceGeneral: 'KRW 15,000',
         priceGuest: 'KRW 15,000',
         information: `
-        <p class="ref-bu-list">※ Guest Benefit: Welcome drink provided(Coffee or Beverage)</p>
-        <p class="ref-bu-list">※ Location: 945 Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 5 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Hotel Guest Benefit: Welcome drink provided(coffee or beverage)</p>
+        <p class="ref-bu-list">※ Location: 945, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Photos taken during class may be used for promotional content. If you do not wish to be photographed or have photos used, please inform us prior to class.</p>
-        <p class="ref-bu-list">※ Free parking is available in front of the venue.</p>
+        <p class="ref-bu-list">※ Photos taken during class may be used for future promotional content. If you do not wish to be photographed or have images used, please inform us before class starts.</p>
+        <p class="ref-bu-list">※ Free parking is available in front of the shop.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -980,12 +1061,12 @@ const activities = [
     },
     {
         program: 'bookmark-diy',
-        title: 'Bookmark DIY',
-        subtitle: 'Stained glass style bookmark completed with Jeju designs',
+        title: '[Seongsan] Bookmark DIY',
+        subtitle: 'Create a stained-glass-style bookmark inspired by Jeju',
         description: `
-        Craft a stained-glass style bookmark that softly glimmers in sunlight.<br />
-        Combine colored acrylics with various Jeju-inspired templates to make a one-of-a-kind bookmark.<br />
-        Experience a special glass art class where Jeju travel memories linger every time you open a book.
+        Make a stained-glass-style bookmark that sparkles softly under the sunlight.<br />
+        Combine various Jeju designs with colorful acrylics to complete a one-of-a-kind bookmark.<br />
+        Experience a special glass art class where Jeju travel memories and vibes linger every time you open a book.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/9tyD0WCFtU1pGkpIlslU_1_',
         heroImage: [
@@ -999,20 +1080,20 @@ const activities = [
         priceGeneral: 'KRW 15,000',
         priceGuest: 'KRW 15,000',
         information: `
-        <p class="ref-bu-list">※ Guest Benefit: Welcome drink provided(Coffee or Beverage)</p>
-        <p class="ref-bu-list">※ Location: 945 Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 5 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Hotel Guest Benefit: Welcome drink provided(coffee or beverage)</p>
+        <p class="ref-bu-list">※ Location: 945, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Photos taken during class may be used for promotional content. If you do not wish to be photographed or have photos used, please inform us prior to class.</p>
-        <p class="ref-bu-list">※ Free parking is available in front of the venue.</p>
+        <p class="ref-bu-list">※ Photos taken during class may be used for future promotional content. If you do not wish to be photographed or have images used, please inform us before class starts.</p>
+        <p class="ref-bu-list">※ Free parking is available in front of the shop.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1022,11 +1103,11 @@ const activities = [
     },
     {
         program: 'hand-mirror-diy',
-        title: 'Hand Mirror DIY',
-        subtitle: 'Hand mirror art class filled with Jeju aesthetic',
+        title: '[Seongsan] Hand Mirror DIY',
+        subtitle: 'Make your own Jeju-inspired hand mirror',
         description: `
-        Add your own colors mixed with Jeju vibes to complete a special hand mirror.<br />
-        Experience an emotional art class that brings back your Jeju travel moments every time you take it out.
+        Incorporate the colors and aesthetic of Jeju by adding your own colors to craft a special hand mirror.<br />
+        Experience an emotional art class that brings back Jeju travel moments every time you pull it out.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/Gql4DSwwgcYzRAtp5ddm_1_',
         heroImage: [
@@ -1040,20 +1121,20 @@ const activities = [
         priceGeneral: 'KRW 20,000',
         priceGuest: 'KRW 20,000',
         information: `
-        <p class="ref-bu-list">※ Guest Benefit: Welcome drink provided(Coffee or Beverage)</p>
-        <p class="ref-bu-list">※ Location: 945 Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 5 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Hotel Guest Benefit: Welcome drink provided(coffee or beverage)</p>
+        <p class="ref-bu-list">※ Location: 945, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Photos taken during class may be used for promotional content. If you do not wish to be photographed or have photos used, please inform us prior to class.</p>
-        <p class="ref-bu-list">※ Free parking is available in front of the venue.</p>
+        <p class="ref-bu-list">※ Photos taken during class may be used for future promotional content. If you do not wish to be photographed or have images used, please inform us before class starts.</p>
+        <p class="ref-bu-list">※ Free parking is available in front of the shop.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1063,13 +1144,13 @@ const activities = [
     },
     {
         program: 'candle-diy',
-        title: 'Jeju Ocean Candle DIY',
-        subtitle: 'Jeju candle class crafted in ocean hues',
+        title: '[Aewol] Jeju Ocean Candle DIY',
+        subtitle: 'Make your own candle inspired by Jeju’s blue sea',
         description: `
-        Make a unique ocean candle using colors and objects resembling the sea of Jeju.<br />
-        Utilize color wax evoking the blue Jeju sea along with seashells, sand, and stones to complete a personalized candle.<br />
-        A cozy DIY class to preserve your Jeju travel moments along with a subtle fragrance.<br />
-        Capture glistening ocean memories inside a small candle.
+        Create a one-of-a-kind ocean candle using colors and objects resembling Jeju's sea.<br />
+        Utilize colored wax reminiscent of blue Jeju seas alongside various objects like shells, sand, and stones to craft a candle infused with your touch.<br />
+        A sentimental DIY class allowing you to cherish Jeju travel moments for a long time accompanied by subtle fragrances.<br />
+        Encapsulate sparkling memories of Jeju's sea inside a small candle.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/O7mQOxk1UtIzPxFdrVOx_1_',
         heroImage: [
@@ -1079,26 +1160,26 @@ const activities = [
         tags: ['REST', 'HEALING'],
         category: 'REST',
         date: '',
-        duration: '10:30 ~ 17:30(Every 30 mins)',
+        duration: '10:30 ~ 17:30(30 minutes intervals)',
         priceGeneral: 'KRW 30,000',
         priceGuest: 'KRW 20,000',
         information: `
-        <p class="ref-bu-list">※ Location: 15 Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do<br />
-     (Takes approx. 70 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 15, Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 70 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Easy and fun program suitable for everyone aged 4 and above.</p>
-        <p class="ref-bu-list">※ Fully customizable experience where you choose parts, fragrances, and colors yourself.</p>
-        <p class="ref-bu-list">※ Class duration is approx. 1 hour to 1 hour 30 minutes.</p>
-        <p class="ref-bu-list">※ Made as a large 270ml candle.</p>
-        <p class="ref-bu-list">※ Can also be made as a candle for candle warmers.</p>
+        <p class="ref-bu-list">※ Anyone aged 4 and above can easily and enjoyably participate.</p>
+        <p class="ref-bu-list">※ A hands-on experience where you personally select all parts, scents, and colors to make your candle.</p>
+        <p class="ref-bu-list">※ Duration is approx. 1 hour to 1 hour 30 minutes.</p>
+        <p class="ref-bu-list">※ Crafted as a large 270ml capacity candle.</p>
+        <p class="ref-bu-list">※ You can also make a candle suitable for use with a candle warmer.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1108,13 +1189,13 @@ const activities = [
     },
     {
         program: 'mood-lamp-diy',
-        title: 'Hydrangea Mood Lamp DIY',
-        subtitle: 'Hydrangea mood lamp class glowing with light',
+        title: '[Aewol] Hydrangea Mood Lamp DIY',
+        subtitle: 'Create your own hydrangea lamp with a soft glow',
         description: `
-        Create a softly glowing mood lamp imbued with Jeju's hydrangea vibe.<br />
-        Combine colorful hydrangea flowers and ornaments to design your own piece, filling your space with warm ambient light.<br />
-        Experience a special Jeju DIY class to cherish your travel moments.<br />
-        Warm up your evening atmosphere with gentle illumination.
+        Create your own softly glowing mood lamp capturing Jeju's hydrangea vibe.<br />
+        Combine colorful hydrangea flowers and objects to design according to your personal taste. Warm light fills the space with an emotional atmosphere.<br />
+        Experience a special Jeju-vibe DIY class to cherish your travel moments long after.<br />
+        Warmly enhance the atmosphere of your day with gentle light.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/fkVEFSdWlCykzjnvScE9_1_',
         heroImage: [
@@ -1125,24 +1206,24 @@ const activities = [
         tags: ['REST', 'HEALING'],
         category: 'REST',
         date: '',
-        duration: '10:30 ~ 17:30(Every 30 mins)',
+        duration: '10:30 ~ 17:30(30 minutes intervals)',
         priceGeneral: 'KRW 35,000',
         priceGuest: 'KRW 30,000',
         information: `
-        <p class="ref-bu-list">※ Location: 15 Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do<br />
-     (Takes approx. 70 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 15, Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 70 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Easy and fun program suitable for everyone aged 4 and above.</p>
-        <p class="ref-bu-list">※ Includes 1 Herbarium LED base.</p>
-        <p class="ref-bu-list">※ Vessels and flowers are self-selected.</p>
+        <p class="ref-bu-list">※ Anyone aged 4 and above can easily and enjoyably participate.</p>
+        <p class="ref-bu-list">※ 1 Herbarium LED base provided</p>
+        <p class="ref-bu-list">※ Containers and flowers are directly selected by participants.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1152,12 +1233,12 @@ const activities = [
     },
     {
         program: 'tea-class',
-        title: 'Private Tea Class',
-        subtitle: 'A gentle time to focus on yourself alongside the subtle scent of tea',
+        title: '[Seongsan] Private Tea Class',
+        subtitle: 'Take a moment for yourself and enjoy the delicate aroma of tea',
         description: `
-        During the first 30 minutes, learn about stories of tea, proper tea utensil usage, and enjoy tea comfortably.<br />
-        After the class, the guide leaves the room, granting you 60 minutes of private tea time in your own quiet space.<br />
-        Explanations of the tea and utensil instructions are provided, allowing first-timers to enjoy without feeling overwhelmed.
+        In this 30-minute class, you’ll hear stories about tea, learn how to use traditional tea utensils, and take time to relax and enjoy your tea.<br />
+        After the class, the guide will step out, allowing you 60 minutes in a private space to fully experience your own tea time.<br />
+        Explanations about tea and tea utensil manuals are provided, ensuring even first-timers can comfortably enjoy without pressure.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/cQe0W3xJE5YGWImGxeDh_1_',
         heroImage: [
@@ -1170,28 +1251,28 @@ const activities = [
         category: 'REST',
         date: '',
         duration: '12:00, 13:00, 14:00, 15:00(Duration: 90 mins)',
-        priceGeneral: 'Not available',
+        priceGeneral: 'Unavailable',
         priceGuest: 'KRW 25,000',
         information: `
-        <p class="ref-bu-list">※ Location: Teahouse B1, 2688 Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 15 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: Teahouse B1, 2688, Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 15 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Casual clothes are NOT allowed; participation is only permitted after changing into yoga wear or sportswear.<br />
-        No refunds if participation is restricted due to inappropriate attire.</p>
-        <p class="ref-bu-list">※ 1 cup of tea per person.(Please select tea type upon reservation.)</p>
-        <p class="ref-bu-list">※ Only 1 team per time slot can book.</p>
+        <p class="ref-bu-list">※ Daily wear is not permitted when participating in this program; entry is allowed only after changing into yoga wear or sportswear.<br />
+        Refunds are not possible if participation is prevented due to improper clothing.</p>
+        <p class="ref-bu-list">※ One tea per person is included. Please choose your tea when booking.</p>
+        <p class="ref-bu-list">※ Only 1 team per session can reserve.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Please enter 10 minutes prior to class start.</li>
-                <li>Late entry is not permitted, and no refunds are provided for missed entries.</li>
-                <li>Up to 1 hour before start: Cancellation and 100% refund available.</li>
-                <li>Within 1 hour of start: Non-refundable.</li>
-                <li>Same-day No-Show: 100% cancellation fee.</li>
+                <li>Please complete entry at least 10 minutes prior to program start.</li>
+                <li>Entry after scheduled time is not permitted, and refunds due to missed entry are unavailable.</li>
+                <li>Up to 1 hour before program start: Cancellation and 100% refund available</li>
+                <li>Cancellation within 1 hour of program start: Non-refundable</li>
+                <li>Day-of No-Show: A 100% cancellation fee applies</li>
             </ul>
         </div>
         `,
@@ -1200,12 +1281,12 @@ const activities = [
     },
     {
         program: 'wall-hanging-diy',
-        title: 'Wall Hanging DIY',
-        subtitle: 'Wall hanging DIY class creating interior objects with yarn and fabric',
+        title: '[Seongsan] Wall Hanging DIY',
+        subtitle: 'Make a decorative wall hanging with yarn and fabric',
         description: `
-        A special time to handcraft colorful traditional Jeju houses.<br />
-        Build a tiny house carrying Jeju vibes step-by-step and cherish your travel memories for a long time.<br />
-        Hang the finished piece by a window or wall to serve as an aesthetic object reminding you of Jeju in daily life.
+        A special time to handcraft colorful traditional Jeju houses yourself.<br />
+        Complete small house items with Jeju aesthetics step-by-step in a DIY class that lets you reminisce about travel moments for a long time.<br />
+        Hang completed artworks near windows or on walls as interior decor objects that bring Jeju to mind in daily life.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/jhZsodnKIazb4kVDV0bn_1_',
         heroImage: [
@@ -1219,8 +1300,8 @@ const activities = [
         priceGeneral: 'KRW 60,000',
         priceGuest: 'KRW 55,000',
         information: `
-        <p class="ref-bu-list">※ Location: 3242 Joongsangan-dongro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-     (Takes approx. 15 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 3242, Joongsangandong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 15 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: ``,
@@ -1229,12 +1310,12 @@ const activities = [
     },
     {
         program: 'glass-art-suncatcher',
-        title: 'Glass Art Suncatcher',
-        subtitle: 'Suncatcher class creating beautiful lights and shadows when sunlight passes through',
+        title: '[Seongsan] Glass Art Suncatcher',
+        subtitle: 'Make your own suncatcher that sparkles in the sunlight',
         description: `
-        Safely and easily experience stained-glass aesthetics without glass cutting or soldering—even beginners can complete their own aesthetic props with ease.<br />
-        The finished suncatcher brings a warm ambience into your space, serving as a special memory created directly during your Jeju trip.<br />
-        Craft your own suncatcher filled with shimmering light.
+        Anyone can safely experience stained glass vibes without glass cutting or soldering, allowing beginners to easily finish personal decor accessories without pressure.<br />
+        The completed suncatcher acts as a special object adding warm vibes to your space, letting you handcraft precious memories from your Jeju trip.<br />
+        Make your own suncatcher filled with sparkling light.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/AMoIJ3UxrVM0UjL7McD5_1_',
         heroImage: [
@@ -1248,10 +1329,10 @@ const activities = [
         priceGeneral: 'KRW 38,000',
         priceGuest: 'KRW 35,000',
         information: `
-        <p class="ref-bu-list">※ Location: Popo Workshop, 93 Ojo-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-     (Takes approx. 10 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: Popo Workshop, 93, Ojo-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 10 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Participation is available for ages 11 and up.</p>
+        <p class="ref-bu-list">※ Available for ages 11 and above.</p>
         `,
         notice: ``,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdR1F796ednS9nNG-sD3pxtvO75mZtZQNsxF_oS72fcuAwgmw/viewform',
@@ -1259,12 +1340,12 @@ const activities = [
     },
     {
         program: 'glass-art-doorbell',
-        title: 'Glass Art Doorbell',
-        subtitle: 'Glass art doorbell class featuring Jeju aesthetics',
+        title: '[Seongsan] Glass Art Doorbell',
+        subtitle: 'A Jeju-inspired glass doorbell with a clear chime',
         description: `
-        Utilize representative Jeju icons such as Hallabong, camellias, and Dol Harubang to craft a special interior prop carrying good luck.<br />
-        Safe and easy for everyone without cutting or soldering, allowing you to enjoy the unique charm and bright colors of stained glass.<br />
-        Brighten up your everyday space with warm Jeju vibes through a doorbell that glimmers beautifully whenever sunlight hits it.
+        Utilize representative Jeju icons like Hallabong tangerines, camellia flowers, and Dolharubang statues to craft special decor items bringing good energy.<br />
+        Safe and accessible for anyone without glass cutting or soldering, offering a comfortable experience with stained glass's unique aesthetic and shimmering colors.<br />
+        Add Jeju's cozy mood to your daily space with a personalized doorbell that shines beautifully whenever sunlight strikes.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/o5rzMpiF835pPq2QnrRv_1_',
         heroImage: [
@@ -1279,10 +1360,10 @@ const activities = [
         priceGeneral: 'KRW 28,000',
         priceGuest: 'KRW 25,000',
         information: `
-        <p class="ref-bu-list">※ Location: Popo Workshop, 93 Ojo-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-     (Takes approx. 10 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: Popo Workshop, 93, Ojo-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 10 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Participation is available for ages 11 and up.</p>
+        <p class="ref-bu-list">※ Available for ages 11 and above.</p>
         `,
         notice: ``,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSe_xXFXoM6FVJ0Y8qwQfrh6C8w9dbENiRCCB_jAX7kfsQLWIw/viewform',
@@ -1290,8 +1371,8 @@ const activities = [
     },
     {
         program: 'pottery-class',
-        title: 'Pottery Class',
-        subtitle: 'Create a special keepsake with your own hands through a traditional pottery experience.',
+        title: '[Pyoseon] Pottery Class',
+        subtitle: 'Shape your own piece of pottery by hand',
         description: `
 		This is an experience where you create your own ceramic piece using a pottery wheel in the traditional way.<br />
 		<br />
@@ -1312,27 +1393,27 @@ const activities = [
         tags: ['LOCAL', 'HANDMADE', 'EXPERIENCE'],
         category: 'LOCAL',
         date: 'Mon ~ Sat',
-        duration: '11:00, 15:00 / 40 ~ 60 mins',
+        duration: '11:00, 15:00/40 mins ~ 60 mins',
         priceGeneral: 'KRW 31,000',
         priceGuest: 'KRW 26,000',
         information: `
-        <p class="ref-bu-list">※ Location: 85 Seongeup-i-ri-ro, Pyoseon-myeon, Seogwipo-si, Jeju<br />
-     (Takes approx. 30 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 85, Seongeup-iri-ro, Pyoseon-myeon, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 30 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Provided items: Ceramic piece made with a potter's wheel(2 teacups, plate, or mug, etc.)</p>
+        <p class="ref-bu-list">※ Items provided: Wheel-spun ceramic artwork(2 teacups or plate or mug, etc.)</p>
         `,
         notice: `
         <li>This program is conducted in Korean only.</li>
-		<li>Guests who fail to arrive without prior notice or arrive more than 10 minutes after the program starts may be considered a No-Show and may not be allowed to participate.</li>
+		<li>Guests who fail to arrive without prior notice or arrive more than 10 minutes after the program starts may be marked as no-shows and may not be allowed to participate.</li>
 		<li>The schedule and program details are subject to change depending on operational circumstances or the host's discretion.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Up to 4 days prior: No cancellation fee</li>
-                <li>3 days prior: 10% fee</li>
-                <li>2 days prior: 30% fee</li>
-                <li>1 day prior: 50% fee</li>
-                <li>Same-day No-Show: 100% fee</li>
+                <li>Up to 4 days prior to use: No cancellation fee</li>
+                <li>3 days prior to use: A 10% cancellation fee applies</li>
+                <li>2 days prior to use: A 30% cancellation fee applies</li>
+                <li>1 day prior to use: A 50% cancellation fee applies</li>
+                <li>Day-of No-Show: A 100% cancellation fee applies</li>
             </ul>
         </div>
         `,
@@ -1341,11 +1422,11 @@ const activities = [
     },
     {
         program: 'day-yoga',
-        title: 'Day Yoga',
-        subtitle: 'Refreshing yoga to greet your travel morning with vitality',
+        title: '[Seongsan] Day Yoga',
+        subtitle: 'Start your morning in Jeju with yoga that refreshes body and mind',
         description: `
-        A class designed to stretch the body and mind, perfect for beginners to yoga and those wishing to start the morning fresh.<br />
-        Moves focus on stretching along the spine to awaken the body.
+        A class designed to stretch body and mind, perfect for beginners and anyone looking to greet the morning refreshed.<br />
+        Includes simple stretching and movements awakening the body along the spine.
         `,
         thumbnail: '/api/editor/attach/view/default/2024/12/8HisF02v6NK4XxNeiL72_1_',
         heroImage: [
@@ -1361,30 +1442,35 @@ const activities = [
         priceGeneral: 'KRW 35,000',
         priceGuest: 'KRW 30,000',
         information: `
-        <p class="ref-bu-list">※ Location: Playce Camp Activity Lounge, 20 Dongryuam-ro, Seongsan-eup, Seogwipo-si, Jeju<br />
-      (Takes approx. 5 minutes by drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Provided item: Yoga mat</p>
-        <p class="ref-bu-list">※ Personal item: Comfortable clothing</p>
-        <p class="ref-bu-list">※ Individual travel required to the venue.</p>
-        <p class="ref-bu-list">※ This class requires a minimum of 2 participants to operate.</p>
-        <p class="ref-bu-list">※ Operating days may vary depending on the instructor's schedule.</p>
-        <p class="ref-bu-list">※ Details are subject to change.</p>
+        <p class="ref-bu-list">※ Location: Playce Camp Activity Lounge, 20, Dongryuam-ro, Seongsan-eup, Seogwipo-si,, Jeju-do, Republic of Korea<br />
+        (Approx. 5 minutes by car from Phoenix Island)</p></p>
+        <p class="ref-bu-list">※ Items provided: Yoga mat</p>
+        <p class="ref-bu-list">※ Personal items: Comfortable clothing</p>
+        <p class="ref-bu-list">※ This class proceeds when 2 or more participants sign up.</p>
+        <p class="ref-bu-list">※ Operating days are subject to change depending on instructor schedules.</p>
+        <p class="ref-bu-list">※ Specific details are subject to change.</p>
+        <!-- <ul class="dot-bu-list">
+            <li>09:50 - Gathering at Playce Camp Activity Lounge</li>
+            <li>10:00 - Class Introduction</li>
+            <li>10:50 - Stretching & Class Session</li>
+            <li>11:20 - Class Ends</li>
+        </ul> -->
         `,
         notice: `
-        <li>Activity programs operate on an advance reservation basis.</li>
-        <li>Guest discounts will be verified on-site on the day of participation using your room key card or reservation confirmation text message.</li>
-        <li>This program is subject to change depending on the host's or organizer's circumstances.</li>
-        <li>If a participant is unfit to participate(e.g., intoxicated, overly excited, threatening), the host may cancel the program.</li>
-        <li>Bookings made between 21:00 the day before and 08:00 on the day of use may be subject to change or cancellation depending on reservation status and weather conditions.</li>
-        <li>Programs may be canceled on the day due to weather conditions; individual notifications will be sent 2 hours before departure with a 100% refund.</li><br />
+        <li>Advance reservations are required.</li>
+        <li>Guest discounts will be verified on-site on the day of participation via room key card or booking confirmation text message.</li>
+        <li>This program is subject to change depending on organizer and host circumstances.</li>
+        <li>Hosts may cancel participation if a participant is in an unfit condition(intoxication, excitement, hostile behavior, etc.).</li>
+        <li>Bookings made between 21:00 the previous day and 08:00 on the day of use, or same-day bookings, may be changed or canceled based on reservation status and weather conditions.</li>
+        <li>Programs may be canceled on the day depending on weather conditions; individual notifications will be sent 2 hours before departure with a 100% refund.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
                 <li>Up to 4 days prior to use: No cancellation fee</li>
-                <li>3 days prior: 10% cancellation fee</li>
-                <li>2 days prior: 30% cancellation fee</li>
-                <li>1 day prior: 50% cancellation fee</li>
-                <li>Same-day No-Show: 100% cancellation fee</li>
+                <li>3 days prior to use: A 10% cancellation fee applies</li>
+                <li>2 days prior to use: A 30% cancellation fee applies</li>
+                <li>1 day prior to use: A 50% cancellation fee applies</li>
+                <li>Day-of No-Show: A 100% cancellation fee applies</li>
             </ul>
         </div>
         `,
@@ -1392,58 +1478,14 @@ const activities = [
         display: true,
     },
     {
-        program: 'morning-yoga',
-        title: 'Morning Yoga',
-        subtitle: 'Wellness yoga class awakening mind and body balance through daily varied programs',
-        description: `
-        Every morning at 08:10, a wellness yoga program unfolds to awaken body-mind balance.<br />
-        From Relax Yoga starting the day with deep relaxation, Meditation Yoga assisting chakra balance and peace of mind, to Restorative Yoga utilizing cypress rollers to release tension.<br />
-        Experience serene and peaceful travel mornings with different daily concepts.
-        `,
-        thumbnail: '/api/editor/attach/view/default/2026/05/PevxgaNHduOhIZQGoDiM_1_',
-        heroImage: [
-            '/api/editor/attach/view/default/2026/05/PevxgaNHduOhIZQGoDiM_1_',
-            '/api/editor/attach/view/default/2026/05/J846Z0L7LhSlli2PQCh4_1_',
-            '/api/editor/attach/view/default/2026/05/OhDjhJCzmJ6dx8umJcc7_1_'
-        ],
-        tags: ['REST', 'HEALING'],
-        category: 'REST',
-        date: 'Mon ~ Sun',
-        duration: '08:10(Duration: 60 ~ 70 mins)',
-        priceGeneral: 'KRW 38,000',
-        priceGuest: 'KRW 35,000',
-        information: `
-        <p class="ref-bu-list">※ Location: Meditation Room B1(Auditorium), 2688 Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-        (Takes approx. 15 minutes by drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Casual clothes are NOT allowed; participation is only permitted after changing into yoga wear or sportswear.<br />
-        No refunds if participation is restricted due to inappropriate attire.</p>
-        `,
-        notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
-        <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
-            <ul class="dot-bu-list">
-                <li>Please enter 10 minutes prior to class start.</li>
-                <li>Late entry is not permitted, and no refunds are provided for missed entries.</li>
-                <li>Up to 1 hour before start: Cancellation and 100% refund available.</li>
-                <li>Within 1 hour of start: Non-refundable.</li>
-                <li>Same-day No-Show: 100% cancellation fee.</li>
-            </ul>
-        </div>
-        `,
-        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSe8PMQr5Pl0zvPQ5xSPcNaZLvoR2Ahg-e-aBWOw47_cWOghHw/viewform',
-        display: false,
-    },
-    {
         program: 'singing-bowl-meditation',
-        title: 'Singing Bowl Meditation',
-        subtitle: 'Meditation awakening mind and body through singing bowl vibrations',
+        title: '[Seongsan] Singing Bowl Meditation',
+        subtitle: 'Calm your body and mind with the deep tones of singing bowls',
         description: `
-        Every day at 17:30, crystal singing bowls with healing energy bring soothing rest through deep resonance and sound.<br />
-        Clear, delicate sounds stabilize brainwaves, gently ease tense senses, and allow you to release accumulated daily fatigue.<br />
-        Focus on your breath amid lingering reverberations to find inner balance and profound tranquility.
+        At 17:30, the deep vibrations and healing tones of crystal singing bowls help your body and mind relax.<br />
+        Clear and delicate sounds stabilize brainwaves while gently easing tense senses,<br />
+        allowing time to let go of accumulated daily fatigue and stress.<br />
+        Focus on your breathing amid softly spreading resonance to find inner balance and deep tranquility.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/EURQkUVmxY7h6HN0usai_1_',
         heroImage: [
@@ -1458,23 +1500,23 @@ const activities = [
         priceGeneral: 'KRW 38,000',
         priceGuest: 'KRW 35,000',
         information: `
-        <p class="ref-bu-list">※ Location: Meditation Room B1(Auditorium), 2688 Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-       (Takes approx. 15 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: Meditation Room B1(Auditorium), 2688, Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 15 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Casual clothes are NOT allowed; participation is only permitted after changing into yoga wear or sportswear.<br />
-        No refunds if participation is restricted due to inappropriate attire.</p>
+        <p class="ref-bu-list">※ Daily wear is not permitted when participating in this program; entry is allowed only after changing into yoga wear or sportswear.<br />
+        Refunds are not possible if participation is prevented due to improper clothing.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Please enter 10 minutes prior to class start.</li>
-                <li>Late entry is not permitted, and no refunds are provided for missed entries.</li>
-                <li>Up to 1 hour before start: Cancellation and 100% refund available.</li>
-                <li>Within 1 hour of start: Non-refundable.</li>
-                <li>Same-day No-Show: 100% cancellation fee.</li>
+                <li>Please complete entry at least 10 minutes prior to program start.</li>
+                <li>Entry after scheduled time is not permitted, and refunds due to missed entry are unavailable.</li>
+                <li>Up to 1 hour before program start: Cancellation and 100% refund available</li>
+                <li>Cancellation within 1 hour of program start: Non-refundable</li>
+                <li>Day-of No-Show: A 100% cancellation fee applies</li>
             </ul>
         </div>
         `,
@@ -1483,12 +1525,12 @@ const activities = [
     },
     {
         program: 'tea-ceremony',
-        title: 'Jeju Tea Gathering',
-        subtitle: 'Tea class featuring 3 types of Jeju tea, tea treats, and DIY matcha whisking',
+        title: '[Seongsan] Jeju Tea Gathering',
+        subtitle: 'Enjoy Jeju teas and traditional tea sweets, and whisk your own matcha',
         description: `
-        A tea class embodying Jeju's natural beauty and mood. Enjoy 3 local tea varieties, tea snacks, and a hands-on matcha whisking experience.<br />
-        Savor distinct aromas and flavors, and create your own matcha using a tea whisk.<br />
-        Find meditative rest in quiet motions while listening to deep stories of Jeju's tea, teawares, and people.
+        A tea class fully reflecting Jeju's nature and sentiment; enjoy 3 teas from Jeju tea gardens, tea treats, and a hands-on Matcha whisking session.<br />
+        Experience distinct aromas and flavors of Jeju tea in one place, whisking Matcha powder into foam using a bamboo whisk to craft your custom Matcha.<br />
+        Feel a meditation-like rest amid delicate hand movements and calm resonance, learning deep Jeju stories embedded in tea, utensils, and people.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/05/DBCCmYRRezjFp4ESQOfh_1_',
         heroImage: [
@@ -1504,21 +1546,21 @@ const activities = [
         priceGeneral: 'KRW 45,000',
         priceGuest: 'KRW 40,000',
         information: `
-        <p class="ref-bu-list">※ Location: Teahouse B1, 2688 Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-      (Takes approx. 15 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: Teahouse B1, 2688, Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 15 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Please enter 10 minutes prior to class start.</li>
-                <li>Late entry is not permitted, and no refunds are provided for missed entries.</li>
-                <li>Up to 1 hour before start: Cancellation and 100% refund available.</li>
-                <li>Within 1 hour of start: Non-refundable.</li>
-                <li>Same-day No-Show: 100% cancellation fee.</li>
+                <li>Please complete entry at least 10 minutes prior to program start.</li>
+                <li>Entry after scheduled time is not permitted, and refunds due to missed entry are unavailable.</li>
+                <li>Up to 1 hour before program start: Cancellation and 100% refund available</li>
+                <li>Cancellation within 1 hour of program start: Non-refundable</li>
+                <li>Day-of No-Show: A 100% cancellation fee applies</li>
             </ul>
         </div>
         `,
@@ -1527,12 +1569,12 @@ const activities = [
     },
     {
         program: 'perfume-diy',
-        title: 'Custom Scent DIY',
-        subtitle: 'Signature scent crafted by blending 50+ Jeju-representative fragrance oils',
+        title: '[Aewol] Custom Scent DIY',
+        subtitle: 'Create your signature scent from a selection of around 50 fragrance ingredients',
         description: `
-        Blend over 50 types of fragrance ingredients—including signature Jeju scents like tangerine, gardenia, and nutmeg—to complete your one-and-only signature scent.<br />
-        Made into a deodorizer or fabric perfume, it can be used across daily spaces like cars, closets, bedding, or fabrics.<br />
-        Remember your Jeju trip long after with lingering fragrances.
+        Blend over 50 fragrance oils including signature Jeju scents like citrus, gardenia, and Torreya to complete your unique signature scent.<br />
+        The completed scent will be made into a deodorizer or fabric perfume suitable for cars, closets, bedding, or fabric spaces in daily life.<br />
+        Remember your Jeju travel moments long after with gently lingering fragrances.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/AfSdvuLfwPra8L4F9xki_1_',
         heroImage: [
@@ -1544,25 +1586,25 @@ const activities = [
         tags: ['REST', 'HEALING'],
         category: 'REST',
         date: '',
-        duration: '10:30 ~ 17:30(Every 30 mins)',
+        duration: '10:30 ~ 17:30(30 minutes intervals)',
         priceGeneral: 'KRW 30,000',
         priceGuest: 'KRW 25,000',
         information: `
-        <p class="ref-bu-list">※ Location: 15 Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do<br />
-      (Takes approx. 70 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 15, Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 70 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Easy and fun program suitable for everyone aged 4 and above.</p>
-        <p class="ref-bu-list">※ Scent blending workshop.</p>
-        <p class="ref-bu-list">※ Makes 200ml deodorizer or fabric perfume.</p>
-        <p class="ref-bu-list">※ Uses 50+ scents including Jeju local fragrances.</p>
+        <p class="ref-bu-list">※ Anyone aged 4 and above can easily and enjoyably participate.</p>
+        <p class="ref-bu-list">※ Direct scent blending class.</p>
+        <p class="ref-bu-list">※ Can make 200ml deodorizer or fabric perfume.</p>
+        <p class="ref-bu-list">※ Uses over 50 types of fragrance oils including Jeju scents.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1572,12 +1614,12 @@ const activities = [
     },
     {
         program: 'diffuser-diy',
-        title: 'Perfume Diffuser DIY',
-        subtitle: 'Crafting perfume diffusers to fill your room with Jeju mood',
+        title: '[Aewol] Perfume Diffuser DIY',
+        subtitle: 'Make your own diffuser to bring a touch of Jeju into your space',
         description: `
-        Hand-select and blend Jeju fragrance oils(gardenia, nutmeg, tangerine) to craft a unique scent.<br />
-        Combine aesthetic bottles and floral ornaments to create a diffuser that doubles as home decor, gently filling your space with comforting scents.<br />
-        Experience a healing DIY class capturing memories through fragrance.
+        Directly select and blend Jeju fragrance oils like gardenia, Torreya, and citrus to craft a unique special scent.<br />
+        Combine aesthetic bottles and floral objects to make a diffuser as beautiful as home decor, filling your space comfortably with subtle aroma.<br />
+        Experience a healing DIY class holding travel memories in scent.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/Spd31nazIhMTCyvcj0Y6_1_',
         heroImage: [
@@ -1588,25 +1630,25 @@ const activities = [
         tags: ['REST', 'HEALING'],
         category: 'REST',
         date: '',
-        duration: '10:30 ~ 17:30(Every 30 mins)',
+        duration: '10:30 ~ 17:30(30 minutes intervals)',
         priceGeneral: 'KRW 35,000',
         priceGuest: 'KRW 30,000',
         information: `
-        <p class="ref-bu-list">※ Location: 15 Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do<br />
-      (Takes approx. 70 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 15, Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 70 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Easy and fun program suitable for everyone aged 4 and above.</p>
-        <p class="ref-bu-list">※ Available in 100ml + 50ml or 150ml sizes.</p>
-        <p class="ref-bu-list">※ Uses diverse Jeju scents(gardenia, nutmeg, tangerine, etc.).</p>
-        <p class="ref-bu-list">※ Self-selected scents and decor objects.</p>
+        <p class="ref-bu-list">※ Anyone aged 4 and above can easily and enjoyably participate.</p>
+        <p class="ref-bu-list">※ Can produce 100ml + 50ml or 150ml diffusers.</p>
+        <p class="ref-bu-list">※ Uses various Jeju fragrance oils like gardenia, Torreya, citrus, etc.</p>
+        <p class="ref-bu-list">※ Personally select fragrance oils and objects during creation.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
@@ -1616,12 +1658,12 @@ const activities = [
     },
     {
         program: 'sachet-class',
-        title: 'Jeju Sachet Class',
-        subtitle: 'Making Jeju-style scented sachets with custom blended fragrances',
+        title: '[Aewol] Jeju Sachet Class',
+        subtitle: 'Blend your own fragrance for a Jeju-inspired scented sachet',
         description: `
-        Blend scents to your personal preference and create custom sachets(scent pouches).<br />
-        Mix various fragrances to form your exclusive scent.<br />
-        Finished sachets release gentle scents for about 4 months, ideal for closets, cars, and bedrooms.
+        Blend scents personally tailored to your taste to craft a sachet(scent pouch).<br />
+        Combine diverse fragrance oils to complete your signature scent.<br />
+        The completed sachet lasts softly for about 4 months, suitable for various spaces like closets, cars, or bedrooms.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/06/LhBRgnFzqoPJiaWDjgaE_1_',
         heroImage: [
@@ -1631,79 +1673,29 @@ const activities = [
         tags: ['REST', 'HEALING'],
         category: 'REST',
         date: '',
-        duration: '10:30 ~ 17:30(Every 30 mins)',
+        duration: '10:30 ~ 17:30(30 minutes intervals)',
         priceGeneral: 'KRW 30,000',
         priceGuest: 'KRW 25,000',
         information: `
-        <p class="ref-bu-list">※ Location: 15 Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do<br />
-      (Takes approx. 70 minutes by drive from Phoenix Island)</p>
+        <p class="ref-bu-list">※ Location: 15, Goseongseo 5-gil, Aewol-eup, Jeju-si, Jeju-do, Republic of Korea<br />
+        (Approx. 70 minutes by car from Phoenix Island)</p>
         <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Easy and fun program suitable for everyone aged 4 and above.</p>
-        <p class="ref-bu-list">※ Includes 1 aging bottle, 2 scent pouches, and 4 sachet pouches.</p>
-        <p class="ref-bu-list">※ Fragrance lasts about 4 months after completion.</p>
+        <p class="ref-bu-list">※ Anyone aged 4 and above can easily and enjoyably participate.</p>
+        <p class="ref-bu-list">※ 1 aging bottle, 2 scent pouches, and 4 sachet pouches provided.</p>
+        <p class="ref-bu-list">※ Scent lasts approx. 4 months after completion.</p>
         `,
         notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
+        <li>Reservations may be confirmed or canceled depending on availability after submission.</li>
+        <li>Program participation is available upon payment of fees after reservation confirmation.</li><br />
         <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
+            <p class="strong">[Cancellation/Refund Policy]</p>
             <ul class="dot-bu-list">
-                <li>Reservation time changes are allowed only up to 1 day prior to the class.</li>
+                <li>Reservation time changes are only allowed up to 1 day before class.</li>
                 <li>No refunds for same-day cancellations or No-Shows.</li>
             </ul>
         </div>
         `,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdTSN5ETYL5cwC91cdPE6cmXX6BAdXfmhWVFvGxzYA1ern8ag/viewform',
         display: true,
-    },
-    {
-        program: 'one-day-wellness',
-        title: 'One-Day Wellness Package',
-        subtitle: 'Choose two classes at your preferred times with the One-Day Wellness Package',
-        description: `
-        Select two preferred time slots between morning(07:00 Meditation & 08:10 Yoga) and evening(17:30 & 19:00 Meditation/Yoga).<br />
-        Morning sessions awaken mind-body balance(Chakra Meditation, Restorative Yoga),<br />
-        while evening sessions present sensory activities like Live Music Meditation, Crystal Singing Bowl Meditation, Hatha Yoga, and Balance Yoga,<br />
-        offering fresh daily wellness experiences.
-        `,
-        thumbnail: '/api/editor/attach/view/default/2026/06/IzJqFInRW5g5sZGyCtjt_1_',
-        heroImage: [
-            '/api/editor/attach/view/default/2026/06/IzJqFInRW5g5sZGyCtjt_1_',
-            '/api/editor/attach/view/default/2026/06/pStUW7rVmFqSUyrAPheS_1_',
-            '/api/editor/attach/view/default/2026/06/mOXaXcAlWlbxfiKr70r0_1_',
-            '/api/editor/attach/view/default/2026/06/otFelRNAWi4rWMwUhiy3_1_',
-            '/api/editor/attach/view/default/2026/06/2XpUCQeKhKtCRQptdt90_1_',
-            '/api/editor/attach/view/default/2026/06/qukBIhmMZs4fqb8oRaCf_1_',
-            '/api/editor/attach/view/default/2026/06/Lkcq2UkGNkS1pQmYKUBu_1_'
-        ],
-        tags: ['REST', 'HEALING'],
-        category: 'REST',
-        date: 'Mon ~ Fri',
-        duration: 'Morning / Afternoon',
-        priceGeneral: 'KRW 60,000',
-        priceGuest: 'KRW 55,000',
-        information: `
-        <p class="ref-bu-list">※ Location: Meditation Room B1(Auditorium), 2688 Haemajihaean-ro, Seongsan-eup, Seogwipo-si, Jeju-do<br />
-      (Takes approx. 10 minutes by drive from Phoenix Island)</p>
-        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
-        <p class="ref-bu-list">※ Casual clothes are NOT allowed; participation is only permitted after changing into yoga wear or sportswear.<br />
-        No refunds if participation is restricted due to inappropriate attire.</p>
-        `,
-        notice: `
-        <li>After receiving the reservation request, your booking may be confirmed or canceled depending on program availability.</li>
-        <li>The program is available upon payment of the fee in advance following booking confirmation.</li><br />
-        <div class="common-txt">
-            <p class="strong">[Cancellation / Refund Policy]</p>
-            <ul class="dot-bu-list">
-                <li>Please enter 10 minutes prior to class start.</li>
-                <li>Late entry is not permitted, and no refunds are provided for missed entries.</li>
-                <li>Up to 1 hour before start: Cancellation and 100% refund available.</li>
-                <li>Within 1 hour of start: Non-refundable.</li>
-                <li>Same-day No-Show: 100% cancellation fee.</li>
-            </ul>
-        </div>
-        `,
-        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSfWwMFZdUZWYKse-ljK-VPuKbB3IPNsoB4LuLSabeqN_uj-kg/viewform',
-        display: false,
     }
 ];
