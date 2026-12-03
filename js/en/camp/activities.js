@@ -740,11 +740,11 @@ const activities = [
         duration: '09:00 ~ 18:00',
         priceGeneral: `
         KRW 150,000<br />
-        (2 Hours/Equipment rental included)
+        (2 hours/equipment rental included)
         `,
         priceGuest: `
         KRW 135,000<br />
-        (2 Hours/Equipment rental included)
+        (2 hours/equipment rental included)
         `,
         information: `
         <p class="ref-bu-list">※ Location: 923, Hwanhaejangseong-ro, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
