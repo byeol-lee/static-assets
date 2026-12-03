@@ -420,12 +420,12 @@ const activities = [
         priceGeneral: `KRW 50,000`,
         priceGuest: `KRW 40,000`,
         information: `
-        <p class="ref-bu-list">※ Duration: Approx. 120 minutes</p>
-        <p class="ref-bu-list">※ Detailed operating hours will be provided upon confirmation of the reservation, depending on the conditions of the day.</p>
-        <p class="ref-bu-list">※ The most suitable oreum will be selected based on the weather and conditions on the day.</p>
         <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
         (Approx. 4 minutes by car from Playce Camp)</p>
         <p class="ref-bu-list">※ Please meet at the address listed above. Your guide will then drive you or walk with you to the program venue.</p>
+        <p class="ref-bu-list">※ Duration: Approx. 120 minutes</p>
+        <p class="ref-bu-list">※ Detailed operating hours will be provided upon confirmation of the reservation, depending on the conditions of the day.</p>
+        <p class="ref-bu-list">※ The most suitable oreum will be selected based on the weather and conditions on the day.</p>
         `,
         notice: `
         <ul class="dot-bu-list">
