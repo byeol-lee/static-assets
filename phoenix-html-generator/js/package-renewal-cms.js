@@ -1330,7 +1330,6 @@ $(document).ready(function () {
     }
 
     async function saveCurrentHtml(saveAs) {
-        if (!validateRequiredFields()) return;
         const tab = activeTab();
         if (!tab) return;
         saveActiveSnapshot();
@@ -1344,7 +1343,6 @@ $(document).ready(function () {
         } catch (error) { alert('HTML 저장에 실패했습니다.\n' + (error.message || error)); }
     }
     async function saveProject(saveAs) {
-        if (!validateRequiredFields()) return;
         const tab = activeTab();
         if (!tab) return;
         saveActiveSnapshot();
@@ -1532,7 +1530,6 @@ $(document).ready(function () {
     });
 
     $('#btn-copy-html').on('click', function () {
-        if (!validateRequiredFields()) return;
         const code = getCurrentHtml();
         navigator.clipboard.writeText(code).then(function () {
             alert('전체 HTML 소스가 복사되었습니다.');
