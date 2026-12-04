@@ -1716,7 +1716,7 @@ body,
     width: 0;
     height: 0;
 }
-/* Keep the work-file action at the bottom of the scrollable form. */
+
 .admin-panel .workspace-save-dock {
     position: sticky;
     bottom: 0;
@@ -1726,4 +1726,8 @@ body,
     justify-content: center;
     margin: 0 -16px -16px;
     background: #666;
+}
+
+.admin-panel .workspace-save-dock:hover {
+    background: #444;
 }
