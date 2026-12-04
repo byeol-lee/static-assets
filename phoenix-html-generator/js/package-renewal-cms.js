@@ -1097,10 +1097,10 @@ $(document).ready(function () {
     const workspaceFields = ['#in-main-badge', '#in-main-title', '#in-main-desc', '#in-info-reserve-period', '#in-info-stay-period', '#in-cta-title', '#in-cta-desc', '#in-bullets'];
 
     function cloneData(value) { return JSON.parse(JSON.stringify(value)); }
-    function getMainTitle(tab) {
+    function getMainTitle(tab, fallback = 'Phoenix HNR Template') {
         const data = tab && tab.data ? tab.data : snapshotWorkspace();
         const title = data && data.fields ? data.fields['#in-main-title'] : '';
-        return String(title || '').trim() || 'Phoenix HNR Template';
+        return String(title || '').trim() || fallback;
     }
     function safeFileName(value) {
         return String(value || 'Phoenix HNR Template').trim().replace(/[\\/:*?"<>|]/g, '_').replace(/[. ]+$/g, '') || 'Phoenix HNR Template';
@@ -1346,7 +1346,7 @@ $(document).ready(function () {
         const tab = activeTab();
         if (!tab) return;
         saveActiveSnapshot();
-        const projectTitle = getMainTitle(tab);
+        const projectTitle = getMainTitle(tab, tab.name.replace(/\.phxwork$/i, ''));
         const project = { format: 'phoenix-hnr-template-project', version: 1, name: projectTitle, data: tab.data };
         try {
             const result = await window.phoenixUploader.saveProject({ project, filePath: tab.projectPath || '', defaultName: safeFileName(projectTitle) + '.phxwork', saveAs: !!saveAs });
