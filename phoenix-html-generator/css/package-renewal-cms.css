@@ -1723,7 +1723,7 @@ body,
     z-index: 2;
     height: 50px;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     margin: 0 -16px -16px;
     background: #666;
 }
