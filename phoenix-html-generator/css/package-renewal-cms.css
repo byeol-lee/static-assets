@@ -20,7 +20,7 @@ body {
 .admin-panel {
     width: 30%;
     min-width: 400px;
-    padding: 16px;
+    padding: 16px 16px 0;
     overflow-y: auto;
     background: #fff;
     border-right: 1px solid #ddd;
@@ -1721,10 +1721,9 @@ body,
     position: sticky;
     bottom: 0;
     z-index: 2;
+    height: 50px;
     display: flex;
     justify-content: flex-end;
     margin: 0 -16px -16px;
-    padding: 12px 16px;
-    border-top: 1px solid #ddd;
-    background: #fff;
+    background: #666;
 }
