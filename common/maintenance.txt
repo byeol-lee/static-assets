@@ -1501,27 +1501,10 @@
 <!-- <button style="display: none;" type="button" class="ticket"
     onclick="location.href='/m/page/reservation/pyeongchang/ticket'">티켓 구매</button> -->
 
-<div class="modal-wrap" data-popup="integrated" style="display: none;">
+<!-- <div class="modal-wrap" data-popup="integrated" style="display: none;">
     <div class="modal-inner">
         <div class="modal-slider">
             <ul class="modal-slider-list swiper-wrapper">
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-28T00:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/v8MARniKkptqKdJFJMUW_1_');">
-                    <a href="/page/board/event/150000047550" class="modal-slider-link" target="_blank">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-22T13:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/c9D8LYD3RjS2TMD6jMdx_1_');">
-                    <a href="javascript:alert('11월 22일(일) 13시 OPEN!');" class="modal-slider-link">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-start="2026-11-22T13:00:00"
-                    data-end="2026-11-22T14:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/c9D8LYD3RjS2TMD6jMdx_1_');">
-                    <a href="/page/reservation/pyeongchang/snowpark/seasonpass" class="modal-slider-link"
-                        target="_blank">
-                    </a>
-                </li>
                 <li class="modal-slider-item swiper-slide"
                     style="background-image: url('/api/editor/attach/view/default/2026/11/pqitSKW4aboCUt6JYe4H_1_');">
                     <a href="/page/board/event/150000047442" class="modal-slider-link" target="_blank">
@@ -1535,11 +1518,6 @@
                 <li class="modal-slider-item swiper-slide" data-end="2027-02-26T00:00:00"
                     style="background-image: url('/api/editor/attach/view/default/2026/11/CVi2reYKZ4gK5QNvD7dC_1_');">
                     <a href="/page/board/package/16163" class="modal-slider-link" target="_blank">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-21T00:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/sM2zHWPI0H6TgxBQwFek_1_');">
-                    <a href="/page/playcecamp/board/package/16201" class="modal-slider-link" target="_blank">
                     </a>
                 </li>
             </ul>
@@ -1558,23 +1536,6 @@
     <div class="modal-inner">
         <div class="modal-slider">
             <ul class="modal-slider-list swiper-wrapper">
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-28T00:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/v8MARniKkptqKdJFJMUW_1_');">
-                    <a href="/page/pyeongchang/board/event/150000047550" class="modal-slider-link" target="_blank">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-22T13:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/c9D8LYD3RjS2TMD6jMdx_1_');">
-                    <a href="javascript:alert('11월 22일(일) 13시 OPEN!');" class="modal-slider-link">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-start="2026-11-22T13:00:00"
-                    data-end="2026-11-22T14:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/c9D8LYD3RjS2TMD6jMdx_1_');">
-                    <a href="/page/reservation/pyeongchang/snowpark/seasonpass" class="modal-slider-link"
-                        target="_blank">
-                    </a>
-                </li>
                 <li class="modal-slider-item swiper-slide"
                     style="background-image: url('/api/editor/attach/view/default/2026/11/pqitSKW4aboCUt6JYe4H_1_');">
                     <a href="/page/pyeongchang/board/event/150000047442" class="modal-slider-link" target="_blank">
@@ -1583,11 +1544,6 @@
                 <li class="modal-slider-item swiper-slide"
                     style="background-image: url('/api/editor/attach/view/default/2026/10/hM73YM8MxlYONTSaVC08_1_');">
                     <a href="/page/customer/notice/14505" class="modal-slider-link" target="_blank">
-                    </a>
-                </li>
-                <li class="modal-slider-item swiper-slide" data-end="2026-10-12T00:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/10/xJVErB4NsNU1ibjXRmxa_1_');">
-                    <a href="/page/pyeongchang/board/package/16153" class="modal-slider-link" target="_blank">
                     </a>
                 </li>
             </ul>
@@ -1632,11 +1588,6 @@
     <div class="modal-inner">
         <div class="modal-slider">
             <ul class="modal-slider-list swiper-wrapper">
-                <li class="modal-slider-item swiper-slide" data-end="2026-11-21T00:00:00"
-                    style="background-image: url('/api/editor/attach/view/default/2026/11/sM2zHWPI0H6TgxBQwFek_1_');">
-                    <a href="/page/playcecamp/board/package/16201" class="modal-slider-link" target="_blank">
-                    </a>
-                </li>
                 <li class="modal-slider-item swiper-slide"
                     style="background-image: url('/api/editor/attach/view/default/2026/04/l3vSqaNLcL1sM8ofBQOo_1_');">
                     <a href="/page/playcecamp/board/event/120000046480" class="modal-slider-link" target="_blank">
@@ -1652,7 +1603,7 @@
             <p class="modal-close-btn">닫기</p>
         </div>
     </div>
-</div>
+</div> -->
 
 <section class="promotion activities">
     <h3 class="section-title">ACTIVITIES</h3>
