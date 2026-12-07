@@ -348,6 +348,10 @@ Info
     opacity: 0.2;
 }
 
+.event-info__label--common::after {
+    background-color: var(--common-color);
+}
+
 .event-info__label--park::after {
     background-color: var(--park-color);
 }
