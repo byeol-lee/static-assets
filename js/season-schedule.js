@@ -1,7 +1,7 @@
 (function () {
     if (!document.getElementById("calendarBody")) return;
 
-    const lang = location.pathname.startsWith("/en/") ? "en" : "ko";
+    const lang = location.pathname.includes("/en/") ? "en" : "ko";
     const eventTypes = {
         opening: { ko: "개장", en: "Opening", className: "" },
         day: { ko: "주간", en: "Daytime", className: "event-day" },
