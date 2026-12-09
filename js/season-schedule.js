@@ -1,8 +1,7 @@
 (function () {
     if (!document.getElementById("calendarBody")) return;
 
-    const lang = document.currentScript?.dataset.lang ||
-        (location.pathname.startsWith("/en/") ? "en" : "ko");
+    const lang = location.pathname.startsWith("/en/") ? "en" : "ko";
     const eventTypes = {
         opening: { ko: "개장", en: "Opening", className: "" },
         day: { ko: "주간", en: "Daytime", className: "event-day" },
@@ -197,7 +196,7 @@
 
                 events[key].forEach(eventKey => {
                     const event = eventTypes[eventKey];
-                    const label = event[lang] || event.ko;
+                    const label = event[lang];
                     ul.innerHTML += `<li class="event-item ${event.className}">${label}</li>`;
                 });
             }
@@ -224,7 +223,9 @@
             row.appendChild(cell);
         }
 
-        body.appendChild(row);
+        if (row.cells.length > 0) {
+            body.appendChild(row);
+        }
     }
 
     document.addEventListener("click", function (e) {
@@ -267,7 +268,6 @@
         cursor: pointer;
         padding: 4px 8px;
         color: #222;
-        ;
     }
 
     .calendar-header h2 {
@@ -349,10 +349,6 @@
 
     .calendar td.disabled strong {
         color: #bbb;
-    }
-
-    .calendar td.disabled ul {
-        display: none;
     }
 
     .schedule {
