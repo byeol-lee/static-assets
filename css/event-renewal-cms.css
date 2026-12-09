@@ -364,32 +364,6 @@ Info
     background-color: var(--camp-color);
 }
 
-.badge {
-    display: inline-block;
-    margin-left: 4px;
-    padding: 0 2px;
-    font-size: 10px;
-    font-weight: 700;
-    color: #f7441b;
-    border-bottom: 1px solid #167a47;
-    line-height: 18px;
-    animation: floatUpDown 1.2s ease-in-out infinite;
-}
-
-@keyframes floatUpDown {
-    0% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-3px);
-    }
-
-    100% {
-        transform: translateY(0);
-    }
-}
-
 
 /* ==================================================
 Body
@@ -742,11 +716,11 @@ CTA
     display: inline-block;
     margin-left: 4px;
     padding: 0 2px;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 700;
     color: #f7441b;
     border-bottom: 1px solid #f7441b;
-    line-height: 18px;
+    line-height: 20px;
     animation: floatUpDown 1.2s ease-in-out infinite;
 }
 
@@ -946,11 +920,9 @@ PC Responsive
     }
 
     .badge {
-        display: inline-block;
         margin-left: 6px;
-        padding: 0 4px;
-        font-size: 14px;
-        line-height: 24px;
+        font-size: 16px;
+        line-height: 26px;
         vertical-align: middle;
     }
 
