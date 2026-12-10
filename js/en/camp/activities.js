@@ -1,5 +1,136 @@
 const activities = [
     {
+        program: 'camellia-tour',
+        title: '[Seogwipo] Camellia Tour',
+        subtitle: 'Discover eastern Jeju’s hidden landscapes and camellias in bloom',
+        description: `
+        Experience Jeju’s winter on “When Camellias Bloom,” a seasonal tour.<br />
+        This small group driving tour takes you to five sites: a spot ablaze with red camellias, a hidden oreum in eastern Jeju, a wide pasture, a cedar forest, and a pampas grass farm.<br />
+        Travel comfortably by car as you discover lesser-known local spots and take in Jeju’s varied winter scenery.<br />
+        Take a break from your routine, experience Jeju’s winter more fully, and make special memories along the way.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/tbY5D7he0r5wLtdeaf2O_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/tbY5D7he0r5wLtdeaf2O_1_',
+            '/api/editor/attach/view/default/2026/12/1eqIVb0h6yLpveuyzW7k_1_',
+            '/api/editor/attach/view/default/2026/12/yzG20LWshQslQAetY3OE_1_',
+            '/api/editor/attach/view/default/2026/12/J7Z3EjLhRWO2DKrkkkgT_1_',
+            '/api/editor/attach/view/default/2026/12/513SdAM8uVWIqOXZVBDd_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        08:00 ~ 20:00
+        `,
+        priceGeneral: `
+        KRW 60,000/person
+        `,
+        priceGuest: `
+        KRW 50,000/person
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 941-1, Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 3 minutes by car from Playce Camp)</p>
+        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Duration: 3 hours</p>
+        <p class="ref-bu-list">※ After booking, you’ll arrange the tour date and time with your guide.</p>
+        <p class="ref-bu-list">※ Camellia bloom times may vary depending on the weather and temperature.</p>
+        <p class="ref-bu-list">※ The sites visited may change depending on the season and local conditions.</p>
+        <p class="ref-bu-list">※ The tour includes outdoor activities, so please wear comfortable clothing and shoes suitable for walking.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdvCuVlfy3AFXLITrmzpBtcfuztKfNo1m4t48xxXneIe2dpaA/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
+        program: 'hueree',
+        title: '[Namwon] Hueree',
+        subtitle: 'Winter camellia and canola flower festivals',
+        description: `
+        Hueree Natural Park is a flower garden at the foot of Hallasan with blooms in every season.<br />
+        Each season brings a different view, from plum blossoms and canola flowers in spring to hydrangeas in summer, pink muhly grass in autumn, and camellias in winter.<br />
+        Enjoy walking trails through Jeju’s natural scenery, scenic photo spots, and activities such as meeting animals and picking tangerines in season.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/mSIf4XCTYrBEd47OzUCk_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/mSIf4XCTYrBEd47OzUCk_1_',
+            '/api/editor/attach/view/default/2026/12/mse1Lwu1DnhHgC6BDlQ5_1_',
+            '/api/editor/attach/view/default/2026/12/Z7oBlwMQXRhY7qOUbNyG_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        Mar ~ Sep 09:00 ~ 19:00<br />
+        Oct ~ Feb 09:00 ~ 18:00
+        `,
+        priceGeneral: `
+        Adults KRW 13,000<br />
+        Youth KRW 11,000<br />
+        Children KRW 10,000
+        `,
+        priceGuest: `
+        Adults KRW 11,700<br />
+        Youth KRW 9,900<br />
+        Children KRW 9,000
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 256, Sillyedong-ro, Namwon-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 45 minutes by car from Playce Camp)</p>
+        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Last admission is 1 hour and 30 minutes before closing.</p>
+        `,
+        notice: false,
+        reservation: 'https://playcecamp.lscompany-coupon.com/?lscompanyResellerProductCode=PR2302107',
+        inquiries: `Hueree <a href="tel:0647322114">064-732-2114</a>`,
+        display: true,
+    },
+    {
+        program: 'camellia-hill',
+        title: '[Andeok] Camellia Hill',
+        subtitle: 'A flower garden surrounded by nature',
+        description: `
+        Camellia Hill is a flower garden set amid Jeju’s beautiful natural scenery.<br />
+        One of Jeju’s best-known arboretums, it offers a different view each season with camellia trees, hydrangeas, and silver grass.<br />
+        Take a leisurely stroll along flower-lined paths and through lush woodland, and capture special moments at photo spots throughout the garden.<br />
+        Enjoy the romance of Jeju with someone special at Camellia Hill, where each season has its own charm.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/vvYYHWreW1HIuBhhxOmu_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/vvYYHWreW1HIuBhhxOmu_1_',
+            '/api/editor/attach/view/default/2026/12/mFm6ETlXivgGK7HjtIJe_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        Mar ~ Oct 08:30 ~ 18:30<br />
+        Nov ~ Feb 08:30 ~ 18:00
+        `,
+        priceGeneral: `
+        Adults KRW 12,000<br />
+        Youth KRW 10,000<br />
+        Children KRW 9,000
+        `,
+        priceGuest: `
+        20% off on-site<br />
+        (No combined discounts, max. 4 companions)
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 166, Byeongak-ro, Andeok-myeon, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 1 hour and 30 minutes by car from Playce Camp)</p>
+        <p class="ref-bu-list">※ Please make your own way to the program venue.</p>
+        <p class="ref-bu-list">※ Last admission is 1 hour before closing.</p>
+        <p class="ref-bu-list">※ Present proof of your stay when you visit to receive the discount.</p>
+        `,
+        notice: false,
+        reservation: false,
+        inquiries: `Camellia Hill <a href="tel:0647590088">064-759-0088</a>`,
+        display: true,
+    },
+    {
         program: 'private-perfume',
         title: '[Jeju Airport] Private Perfume Class',
         subtitle: 'Create your own perfume with around 100 premium fragrance ingredients',
