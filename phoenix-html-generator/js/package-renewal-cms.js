@@ -23,8 +23,8 @@ $(document).ready(function () {
             stayCategory: "",
             rooms: [
                 {
-                    period: "0",
-                    room: "",
+                    period: "0000.00.00",
+                    room: "객실 선택",
                     weekdayPrice: "",
                     weekdayLink: "",
                     weekendPrice: "",
@@ -54,7 +54,7 @@ $(document).ready(function () {
             '스탠다드', '스위트', '로얄', '로얄 스위트',
             '수페리어', '수페리어 발코니', '가누다 힐링 스위트'
         ],
-        'PHOENIX ISLAND': ['로얄', '로얄 스위트', '힐리우스'],
+        'PHOENIX ISLAND': ['로얄', '로얄 스위트', '로얄 스위트 A', '로얄 스위트 B', '로얄 스위트 O', '힐리우스'],
         'PLAYCE CAMP by PHOENIX': ['스탠다드', '스탠다드 +', '디럭스', '로프트', '듀플렉스 I', '듀플렉스 II', '듀플렉스 +', '펜트하우스']
     };
 
@@ -323,6 +323,21 @@ $(document).ready(function () {
               </div>
             </div>
 
+            <div style="display:flex; gap:8px;">
+              <div class="form-group" style="flex:1;">
+                <label>적용 요일/일자</label>
+                <input type="text" class="in-label-specific" data-sidx="${sIdx}" data-ridx="${rIdx}" value="${escapeFormValue(room.specificLabel || '')}" placeholder="금 ~ 토 또는 금요일/일요일">
+              </div>
+              <div class="form-group" style="flex:1;">
+                <label>특정 요금</label>
+                <input type="text" class="in-price-specific" data-sidx="${sIdx}" data-ridx="${rIdx}" value="${formatNumber(room.specificPrice || '')}" placeholder="300,000">
+              </div>
+              <div class="form-group" style="flex:1;">
+                <label>특정 예약 URL/유선</label>
+                <input type="text" class="in-link-specific reservation-input" data-sidx="${sIdx}" data-ridx="${rIdx}" value="${escapeFormValue(room.specificLink || '')}" placeholder="https://... or 0212345678">
+              </div>
+            </div>
+
           </div>
         `;
             });
@@ -506,7 +521,7 @@ $(document).ready(function () {
         renderTemplate();
     });
 
-    $(document).on('input', '.in-price-weekday, .in-price-weekend, .in-price-holiday, .in-price-common', function () {
+    $(document).on('input', '.in-price-weekday, .in-price-weekend, .in-price-holiday, .in-price-common, .in-price-specific', function () {
         const $this = $(this);
         const originalVal = $this.val();
         const formatted = formatNumber(originalVal);
@@ -523,11 +538,12 @@ $(document).ready(function () {
         stayGroupsData[sIdx].rooms[rIdx].weekendPrice = $parent.find('.in-price-weekend').val();
         stayGroupsData[sIdx].rooms[rIdx].holidayPrice = $parent.find('.in-price-holiday').val();
         stayGroupsData[sIdx].rooms[rIdx].commonPrice = $parent.find('.in-price-common').val();
+        stayGroupsData[sIdx].rooms[rIdx].specificPrice = $parent.find('.in-price-specific').val();
 
         renderTemplate();
     });
 
-    $(document).on('input propertychange change', '.in-price-period, .in-price-room, .in-link-weekday, .in-link-weekend, .in-link-holiday, .in-link-common', function () {
+    $(document).on('input propertychange change', '.in-price-period, .in-price-room, .in-link-weekday, .in-link-weekend, .in-link-holiday, .in-link-common, .in-label-specific, .in-link-specific', function () {
         const sIdx = $(this).data('sidx');
         const rIdx = $(this).data('ridx');
         const $parent = $(this).closest('.room-item-form');
@@ -539,6 +555,8 @@ $(document).ready(function () {
         stayGroupsData[sIdx].rooms[rIdx].weekendLink = $parent.find('.in-link-weekend').val();
         stayGroupsData[sIdx].rooms[rIdx].holidayLink = $parent.find('.in-link-holiday').val();
         stayGroupsData[sIdx].rooms[rIdx].commonLink = $parent.find('.in-link-common').val();
+        stayGroupsData[sIdx].rooms[rIdx].specificLabel = $parent.find('.in-label-specific').val();
+        stayGroupsData[sIdx].rooms[rIdx].specificLink = $parent.find('.in-link-specific').val();
 
         renderTemplate();
     });
@@ -680,7 +698,7 @@ $(document).ready(function () {
         }
     });
 
-    $('input:not(.in-card-title, .in-card-link, .in-price-stay, .in-price-notice, .in-price-period, .in-price-room, .in-price-weekday, .in-link-weekday, .in-price-weekend, .in-link-weekend, .in-price-holiday, .in-link-holiday, .in-price-common, .in-link-common), textarea:not(.in-card-sub, .in-card-notice, .in-price-notice)').on('input propertychange change', function () {
+    $('input:not(.in-card-title, .in-card-link, .in-price-stay, .in-price-notice, .in-price-period, .in-price-room, .in-price-weekday, .in-link-weekday, .in-price-weekend, .in-link-weekend, .in-price-holiday, .in-link-holiday, .in-price-common, .in-link-common, .in-label-specific, .in-price-specific, .in-link-specific), textarea:not(.in-card-sub, .in-card-notice, .in-price-notice)').on('input propertychange change', function () {
         renderTemplate();
     });
 
@@ -885,7 +903,7 @@ $(document).ready(function () {
                 if (!periodMap[periodKey]) periodMap[periodKey] = [];
                 periodMap[periodKey].push(r);
 
-                ['weekdayPrice', 'weekendPrice', 'holidayPrice', 'commonPrice'].forEach(pKey => {
+                ['weekdayPrice', 'weekendPrice', 'holidayPrice', 'commonPrice', 'specificPrice'].forEach(pKey => {
                     if (r[pKey] && r[pKey].trim() !== '') {
                         const num = parseInt(r[pKey].replace(/[^0-9]/g, '')) || Infinity;
                         if (num < minPriceNum) minPriceNum = num;
@@ -915,7 +933,12 @@ $(document).ready(function () {
                         { label: '주중', price: item.weekdayPrice, link: item.weekdayLink },
                         { label: '주말', price: item.weekendPrice, link: item.weekendLink },
                         { label: '연휴', price: item.holidayPrice, link: item.holidayLink },
-                        { label: '공통', price: item.commonPrice, link: item.commonLink }
+                        { label: '공통', price: item.commonPrice, link: item.commonLink },
+                        {
+                            label: escapeFormValue((item.specificLabel || '').trim() || '특정'),
+                            price: item.specificPrice,
+                            link: item.specificLink
+                        }
                     ];
 
                     rawTypes.forEach(t => {
