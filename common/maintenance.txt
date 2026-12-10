@@ -1611,6 +1611,42 @@
     <div class="main-thumb-list">
         <ul class="list">
             <li class="item">
+                <a href="/static/playcecamp/activities/program?program=camellia-tour"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/tbY5D7he0r5wLtdeaf2O_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[서귀포] 동백 명소 투어</div>
+                        <div class="info">동백꽃과 함께 만나는 제주 동쪽의 숨은 풍경</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
+                <a href="/static/playcecamp/activities/program?program=hueree"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/mSIf4XCTYrBEd47OzUCk_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[남원] 휴애리</div>
+                        <div class="info">겨울에 펼쳐지는 동백과 유채 축제</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
+                <a href="/static/playcecamp/activities/program?program=camellia-hill"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/vvYYHWreW1HIuBhhxOmu_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[안덕] 카멜리아힐</div>
+                        <div class="info">자연 속에서 만나는 꽃의 정원</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
                 <a href="/static/playcecamp/activities/program?program=private-perfume"
                     class="link promotion-link countable-banner">
                     <div class="thumb">
@@ -1667,42 +1703,6 @@
                     <div class="con">
                         <div class="title">[성산] 제주 전통 고망낚시</div>
                         <div class="info">제주 전통 방식으로 즐기는 특별한 바다 낚시</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=scent-lab"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/10/O5MkTrQ5ylgCq20hcP5F_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[표선] 향 취향 연구소</div>
-                        <div class="info">나의 이미지와 취향을 담은 시그니처 향수</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=water-singing-bowl"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/10/yIttR1qsHk7mAd4FEjY0_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[성산] 워터 싱잉 볼</div>
-                        <div class="info">물 위에서 느끼는 잔잔한 울림과 깊은 이완</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=buddy-ride"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/10/GhVK4Loa4o3WMbU2TBww_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[성산] 버디 라이드</div>
-                        <div class="info">전기 자전거로 만나는 제주 동쪽의 숨은 풍경</div>
                     </div>
                 </a>
             </li>
