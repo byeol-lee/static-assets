@@ -1725,9 +1725,9 @@ body,
     display: flex;
     justify-content: center;
     margin: 0 -16px -16px;
-    background: #666;
+    background: #222;
 }
 
-.admin-panel .workspace-save-dock:hover {
-    background: #444;
+.admin-panel .workspace-save-dock .btn-action{
+    background: #222;
 }
