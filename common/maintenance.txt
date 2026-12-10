@@ -1507,7 +1507,7 @@
         <div class="modal-slider">
             <ul class="modal-slider-list swiper-wrapper">
                 <li class="modal-slider-item swiper-slide"
-                    style="background-image: url('/api/editor/attach/view/default/2026/12/cSk5lpKcKPxlRgQOnF59_1_');">
+                    style="background-image: url('/api/editor/attach/view/default/2026/12/44iAUDXC81B52iD2WzrP_1_');">
                     <a href="/page/board/event/140000047742" class="modal-slider-link" target="_blank">
                     </a>
                 </li>
@@ -1528,7 +1528,7 @@
         <div class="modal-slider">
             <ul class="modal-slider-list swiper-wrapper">
                 <li class="modal-slider-item swiper-slide"
-                    style="background-image: url('/api/editor/attach/view/default/2026/12/cSk5lpKcKPxlRgQOnF59_1_');">
+                    style="background-image: url('/api/editor/attach/view/default/2026/12/44iAUDXC81B52iD2WzrP_1_');">
                     <a href="/page/pyeongchang/board/event/140000047742" class="modal-slider-link" target="_blank">
                     </a>
                 </li>
