@@ -1,5 +1,136 @@
 const activities = [
     {
+        program: 'camellia-tour',
+        title: '[서귀포] 동백 명소 투어',
+        subtitle: '동백꽃과 함께 만나는 제주 동쪽의 숨은 풍경',
+        description: `
+        제주의 겨울을 특별하게 만나는 시즌 한정 투어, 「동백꽃 필 무렵」<br />
+        붉게 물든 동백꽃 명소부터 제주 동쪽의 숨은 오름, 드넓은 목초지, 삼나무 숲, 팜파스 농장까지 총 5곳을 둘러보는 소규모 차량 동행 투어입니다.<br />
+        차량을 이용해 편안하게 이동하며, 잘 알려지지 않은 로컬 명소와 제주의 다채로운 겨울 풍경을 만나 보세요.<br />
+        일상에서 벗어나 제주의 겨울을 한층 더 깊이 느끼고, 특별한 여행의 순간을 만들어 보세요.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/tbY5D7he0r5wLtdeaf2O_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/tbY5D7he0r5wLtdeaf2O_1_',
+            '/api/editor/attach/view/default/2026/12/1eqIVb0h6yLpveuyzW7k_1_',
+            '/api/editor/attach/view/default/2026/12/yzG20LWshQslQAetY3OE_1_',
+            '/api/editor/attach/view/default/2026/12/J7Z3EjLhRWO2DKrkkkgT_1_',
+            '/api/editor/attach/view/default/2026/12/513SdAM8uVWIqOXZVBDd_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        08:00 ~ 20:00
+        `,
+        priceGeneral: `
+        60,000원(1인)
+        `,
+        priceGuest: `
+        50,000원(1인)
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        (플레이스 캠프에서 차량으로 약 3분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 소요 시간: 3시간</p>
+        <p class="ref-bu-list">※ 프로그램 예약 후 가이드와 일정 및 시간을 조율하여 진행됩니다.</p>
+        <p class="ref-bu-list">※ 동백꽃 개화 시기는 날씨와 기온에 따라 달라질 수 있습니다.</p>
+        <p class="ref-bu-list">※ 방문 장소는 계절 및 현장 상황에 따라 변경될 수 있습니다.</p>
+        <p class="ref-bu-list">※ 야외 활동이 포함되어 있으니 편안한 복장과 걷기 좋은 신발을 착용해 주세요.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdvCuVlfy3AFXLITrmzpBtcfuztKfNo1m4t48xxXneIe2dpaA/viewform?usp=publish-editor',
+        inquiries: ``,
+        display: true,
+    },
+    {
+        program: 'hueree',
+        title: '[남원] 휴애리',
+        subtitle: '겨울에 펼쳐지는 동백과 유채 축제',
+        description: `
+        한라산 자락에서 만나는 사계절 꽃의 정원, 휴애리 자연생활공원<br />
+        봄의 매화와 유채꽃, 여름의 수국, 가을의 핑크뮬리, 겨울의 동백꽃까지 계절마다 새로운 풍경을 선사합니다.<br />
+        제주 자연을 담은 산책로와 아름다운 포토 존은 물론, 동물 교감과 시즌별 감귤 따기 등 다양한 즐길 거리도 마련되어 있습니다.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/mSIf4XCTYrBEd47OzUCk_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/mSIf4XCTYrBEd47OzUCk_1_',
+            '/api/editor/attach/view/default/2026/12/mse1Lwu1DnhHgC6BDlQ5_1_',
+            '/api/editor/attach/view/default/2026/12/Z7oBlwMQXRhY7qOUbNyG_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        3 ~ 9월 09:00 ~ 19:00<br />
+        10 ~ 2월 09:00 ~ 18:00
+        `,
+        priceGeneral: `
+        성인 13,000원<br />
+        청소년 11,000원<br />
+        소인 10,000원 
+        `,
+        priceGuest: `
+        성인 11,700원<br />
+        청소년 9,900원<br />
+        소인 9,000원 
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 서귀포시 남원읍 신례동로 256<br />
+        (플레이스 캠프에서 차량으로 약 45분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 운영 시간 기준 1시간 30분 전에는 입장이 마감됩니다.</p>
+        `,
+        notice: false,
+        reservation: 'https://playcecamp.lscompany-coupon.com/?lscompanyResellerProductCode=PR2302107',
+        inquiries: `휴애리 <a href="tel:0647322114">064-732-2114</a>`,
+        display: true,
+    },
+    {
+        program: 'camellia-hill',
+        title: '[안덕] 카멜리아힐',
+        subtitle: '자연 속에서 만나는 꽃의 정원',
+        description: `
+        제주의 아름다운 자연 속에서 만나는 꽃의 정원, 카멜리아힐<br />
+        동백나무를 비롯해 수국, 억새 등 계절마다 다채로운 풍경을 선사하는 제주 대표 수목원입니다.<br />
+        아름다운 꽃길과 울창한 숲길을 따라 여유로운 산책을 즐기고, 곳곳에 마련된 감성 포토 존에서 특별한 순간을 사진으로 남겨 보세요.<br />
+        사계절 각기 다른 매력을 선사하는 카멜리아힐에서 소중한 사람과 함께 제주의 낭만을 만끽해 보세요.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/vvYYHWreW1HIuBhhxOmu_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/vvYYHWreW1HIuBhhxOmu_1_',
+            '/api/editor/attach/view/default/2026/12/mFm6ETlXivgGK7HjtIJe_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        3 ~ 10월 08:30 ~ 18:30<br />
+        11 ~ 2월 08:30 ~ 18:00
+        `,
+        priceGeneral: `
+        성인 12,000원<br />
+        청소년 10,000원<br />
+        소인 9,000원 
+        `,
+        priceGuest: `
+        현장 20% 할인<br />
+        (중복 할인 불가, 동반 4인까지)
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 서귀포시 안덕면 병악로 166<br />
+        (플레이스 캠프에서 차량으로 약 1시간 30분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 운영 시간 기준 1시간 전에는 입장이 마감됩니다.</p>
+        <p class="ref-bu-list">※ 투숙 인증 내역을 지참하여 방문 후 할인 혜택을 받으실 수 있습니다.</p>
+        `,
+        notice: false,
+        reservation: false,
+        inquiries: `카멜리아힐 <a href="tel:0647590088">064-759-0088</a>`,
+        display: true,
+    },
+    {
         program: 'private-perfume',
         title: '[제주공항] 프라이빗 퍼퓸 클래스',
         subtitle: '100여 가지 프리미엄 향료로 완성하는 나만의 향수',
