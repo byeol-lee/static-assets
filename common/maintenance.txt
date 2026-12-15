@@ -1596,6 +1596,18 @@
     <div class="main-thumb-list">
         <ul class="list">
             <li class="item">
+                <a href="/static/playcecamp/activities/program?program=camellia-forest"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[남원] 동백포레스트</div>
+                        <div class="info">제주 자연 그대로의 선(善)을 지킨 동백나무 숲</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
                 <a href="/static/playcecamp/activities/program?program=camellia-tour"
                     class="link promotion-link countable-banner">
                     <div class="thumb">
@@ -1676,18 +1688,6 @@
                     <div class="con">
                         <div class="title">[표선] 시크릿 억새 투어</div>
                         <div class="info">제주의 숨은 억새 스팟 속에서 만나는 쉼</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=gomang-fishing"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/11/Z8MAUPvIk2mcplz34oqi_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[성산] 제주 전통 고망낚시</div>
-                        <div class="info">제주 전통 방식으로 즐기는 특별한 바다 낚시</div>
                     </div>
                 </a>
             </li>
