@@ -1,5 +1,51 @@
 const activities = [
     {
+        program: 'camellia-forest',
+        title: '[남원] 동백포레스트',
+        subtitle: '제주 자연 그대로의 선(善)을 지킨 동백나무 숲',
+        description: `
+        아기 동백나무로 조성되어 있는 동백 군락지, 수령 40여 년 동백나무들이 본래 심어졌던 자리에서<br />
+        오랜 시간 동안 자연적인 시간의 흐름대로 자라 동백나무숲을 이루었습니다.<br />
+        동백포레스트를 가득 채운 동백나무는 세상에서 가장 아름다운 분홍빛으로 아름다운 겨울 제주의 정취를 선사합니다.<br />
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_',
+            '/api/editor/attach/view/default/2026/12/4NYJU6zpDQXy4jvsGZgp_1_',
+            '/api/editor/attach/view/default/2026/12/wiFSmH2soCcGloYk3u1b_1_',
+            '/api/editor/attach/view/default/2026/12/gylUuxqHz4IkajpyzOgn_1_',
+            '/api/editor/attach/view/default/2026/12/f4MARTUYNJtbKy8LphIq_1_',
+            '/api/editor/attach/view/default/2026/12/xPlPmxowLNiSmbzV7kQz_1_',
+            '/api/editor/attach/view/default/2026/12/B3dCqWBEP6yUHmv3zwuJ_1_',
+            '/api/editor/attach/view/default/2026/12/gL1Fo4M65GLiGPy1R6hm_1_',
+            '/api/editor/attach/view/default/2026/12/kTTPY0IvkIpDOj2SkyV1_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        09:00 ~ 18:00
+        `,
+        priceGeneral: `
+        성인 7,000원<br />
+        청소년/경로 5,000원
+        `,
+        priceGuest: `
+        2,000원 할인
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주 서귀포시 남원읍 생기악로 53-38<br />
+        (휘닉스 아일랜드에서 차량으로 약 55분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 운영 시간 기준 1시간 전에는 입장이 마감됩니다.</p>
+        <p class="ref-bu-list">※ 투숙 인증 내역을 지참하여 방문 후 할인 혜택을 받으실 수 있습니다.</p>
+        `,
+        notice: false,
+        reservation: false,
+        inquiries: `동백포레스트 <a href="tel:050713312102">0507-1331-2102</a>`,
+        display: true,
+    },
+    {
         program: 'camellia-tour',
         title: '[서귀포] 동백 명소 투어',
         subtitle: '동백꽃과 함께 만나는 제주 동쪽의 숨은 풍경',
