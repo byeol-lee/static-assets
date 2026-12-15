@@ -1,5 +1,51 @@
 const activities = [
     {
+        program: 'camellia-forest',
+        title: '[Namwon] Camellia Forest',
+        subtitle: 'A camellia grove that preserves Jeju’s natural beauty',
+        description: `
+        What began as a grove of young camellia trees has grown into a forest over time,<br />
+        with trees now around 40 years old still growing where they were first planted.<br />
+        In winter, the camellias fill the forest with beautiful shades of pink, capturing the charm of Jeju in winter.<br />
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_',
+            '/api/editor/attach/view/default/2026/12/4NYJU6zpDQXy4jvsGZgp_1_',
+            '/api/editor/attach/view/default/2026/12/wiFSmH2soCcGloYk3u1b_1_',
+            '/api/editor/attach/view/default/2026/12/gylUuxqHz4IkajpyzOgn_1_',
+            '/api/editor/attach/view/default/2026/12/f4MARTUYNJtbKy8LphIq_1_',
+            '/api/editor/attach/view/default/2026/12/xPlPmxowLNiSmbzV7kQz_1_',
+            '/api/editor/attach/view/default/2026/12/B3dCqWBEP6yUHmv3zwuJ_1_',
+            '/api/editor/attach/view/default/2026/12/gL1Fo4M65GLiGPy1R6hm_1_',
+            '/api/editor/attach/view/default/2026/12/kTTPY0IvkIpDOj2SkyV1_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        09:00 ~ 18:00
+        `,
+        priceGeneral: `
+        Adults KRW 7,000<br />
+        Youth/Seniors KRW 5,000
+        `,
+        priceGuest: `
+        KRW 2,000 off
+        `,
+        information: `
+        <p class="ref-bu-list">※ Location: 53-38, Saenggiak-ro, Namwon-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
+        (Approx. 53 minutes by car from Playce Camp)</p>
+        <p class="ref-bu-list">※ Please make your own way to the venue.</p>
+        <p class="ref-bu-list">※ Last admission is 1 hour before closing.</p>
+        <p class="ref-bu-list">※ Present proof of your stay when you visit to receive the discount.</p>
+        `,
+        notice: false,
+        reservation: false,
+        inquiries: `Camellia Forest <a href="tel:+8250713312102">+82-507-1331-2102</a>`,
+        display: true,
+    },
+    {
         program: 'camellia-tour',
         title: '[Seogwipo] Camellia Tour',
         subtitle: 'Discover eastern Jeju’s hidden landscapes and camellias in bloom',
