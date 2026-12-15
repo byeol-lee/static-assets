@@ -1599,7 +1599,7 @@
                 <a href="/static/playcecamp/activities/program?program=camellia-forest"
                     class="link promotion-link countable-banner">
                     <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/12/Cd8PUeUGHwTAsKpq3p1T_1_" alt="" class="img">
+                        <img src="/api/editor/attach/view/default/2026/12/gL1Fo4M65GLiGPy1R6hm_1_" alt="" class="img">
                     </div>
                     <div class="con">
                         <div class="title">[남원] 동백포레스트</div>
