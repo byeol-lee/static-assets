@@ -72,13 +72,11 @@ a:hover {
     margin: 0 auto;
 }
 
-.event-info__text {
-    margin: 24px 0 0;
-}
-
+.event-info__text,
 .event-info__list {
     margin: 40px 0 0;
 }
+
 /* ==================================================
    02. event-body
 ================================================== */
@@ -141,7 +139,12 @@ a:hover {
     ================================================== */
 
     .event-info {
-        margin: 80px auto 0;
+        margin: 0 auto;
+    }
+
+    .event-info__text,
+    .event-info__list {
+        margin: 24px 0 0;
     }
 
     /* ==================================================
