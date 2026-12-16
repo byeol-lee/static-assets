@@ -993,7 +993,9 @@ PC Responsive
         line-height: 48px;
     }
 
-
+    .event-body .table-container.deco.inner-bordered.center.compact ~ .event-info__note {
+        margin: 0;
+    }
 
 
     
