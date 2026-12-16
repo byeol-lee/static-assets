@@ -299,7 +299,6 @@ Info
     position: relative;
     color: #666;
     padding-left: 20px;
-    /* word-break: break-all; */
 }
 
 .event-info__note::before {
@@ -969,6 +968,19 @@ PC Responsive
         margin: 0 auto 80px;
     }
 
+
+    .event-body.type1 {
+        display: grid;
+    }
+
+    .event-body__inner {
+        display: flex;
+        gap: 40px;
+        align-items: flex-start;
+    }
+
+
+    
     .event-body+.event-body:nth-child(n+1) {
         margin-top: -40px;
     }
@@ -1019,9 +1031,9 @@ PC Responsive
         padding-left: 16px;
     }
 
-    .table-container.deco.inner-bordered.center~.event-info__note {
+    /* .table-container.deco.inner-bordered.center~.event-info__note {
         margin: -70px 0 80px;
-    }
+    } */
 
     /* =========================
     ETC
