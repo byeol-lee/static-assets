@@ -980,7 +980,7 @@ PC Responsive
         margin: 80px 0 0;
     }
 
-    .event-body .table-container.deco.inner-bordered.compact {
+    .event-body.type1 .table-container.deco.inner-bordered.compact {
         margin: 80px 0 0;
     }
 
@@ -995,7 +995,7 @@ PC Responsive
         line-height: 48px;
     }
 
-    .event-body .table-container.deco.inner-bordered.center.compact ~ .event-info__note:first-child {
+    .event-body.type1 .table-container.deco.inner-bordered.center.compact ~ .event-info__note:first-child {
         margin: 8px 0 0;
     }
 
