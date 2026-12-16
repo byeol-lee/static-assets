@@ -109,7 +109,7 @@ a:hover {
 }
 
 .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
-    margin: 40px 0 0;
+    margin: 32px 0 0;
 }
 
 .event-body.type1 .table-container.deco.inner-bordered.center.compact ~ .event-info__note {
@@ -175,7 +175,7 @@ a:hover {
     }
 
     .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
-        margin: 24px 0 0;
+        margin: 16px 0 0;
     }
 
     /* ==================================================
