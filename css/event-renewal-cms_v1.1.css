@@ -177,4 +177,12 @@ a:hover {
     .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
         margin: 24px 0 0;
     }
+
+    /* ==================================================
+       03. event-navigation
+    ================================================== */
+
+    .event-navigation {
+        margin: 40px auto 0;
+    }
 }
