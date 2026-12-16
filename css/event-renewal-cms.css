@@ -95,7 +95,7 @@ ul {
     --island-color: #0079c3;
     --camp-color: #e6007e;
     --common-color: #f7441b;
-    --hightlight-weight: 600;
+    --emphasis-weight: 600;
 }
 
 .event-hero__badge {
@@ -276,22 +276,22 @@ Info
 }
 
 .event-info__value--park {
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
     color: var(--park-color);
 }
 
 .event-info__value--island {
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
     color: var(--island-color);
 }
 
 .event-info__value--camp {
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
     color: var(--camp-color);
 }
 
 .event-info__value--common {
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
     color: var(--common-color);
 }
 
@@ -370,7 +370,7 @@ Info
 
 .event-detail__content .highlight {
     position: relative;
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
 }
 
 .event-detail__content .highlight::after {
@@ -398,7 +398,7 @@ Info
 }
 
 .event-detail__content .accent {
-    font-weight: var(--hightlight-weight);
+    font-weight: var(--emphasis-weight);
     color: var(--common-color);
 }
 
@@ -990,7 +990,7 @@ PC Responsive
 
     .event-body__title--heading {
         font-size: 32px;
-        font-weight: var(--hightlight-weight);
+        font-weight: var(--emphasis-weight);
         line-height: 48px;
     }
 
