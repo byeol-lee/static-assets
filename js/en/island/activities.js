@@ -242,7 +242,7 @@ const activities = [
         KRW 50,000
         `,
         priceGuest: `
-        KRW 40,000
+        KRW 45,000
         `,
         information: `
         <p class="ref-bu-list">※ Location: 941-1 Ojo-ri, Seongsan-eup, Seogwipo-si, Jeju-do, Republic of Korea<br />
