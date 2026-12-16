@@ -398,6 +398,23 @@ Info
     background-color: var(--camp-color);
 }
 
+.event-detail__content .accent {
+    font-weight: var(--hightlight-weight);
+    color: var(--common-color);
+}
+
+.event-detail__content .accent.park {
+    color: var(--park-color);
+}
+
+.event-detail__content .accent.island {
+    color: var(--island-color);
+}
+
+.event-detail__content .accent.camp {
+    color: var(--camp-color);
+}
+
 @media screen and (min-width: 1024px) {
     .event-detail__content .highlight::after {
         bottom: 2px;
