@@ -242,7 +242,7 @@ const activities = [
         50,000원
         `,
         priceGuest: `
-        40,000원
+        45,000원
         `,
         information: `
         <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
