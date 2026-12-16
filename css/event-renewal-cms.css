@@ -984,6 +984,17 @@ PC Responsive
         margin: 0;
     }
 
+    .event-body__title {
+        text-align: center;
+    }
+
+    .event-body__title--heading {
+        font-size: 32px;
+        line-height: 48px;
+    }
+
+
+
 
     
     .event-body+.event-body:nth-child(n+1) {
