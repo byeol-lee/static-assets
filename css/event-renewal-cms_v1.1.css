@@ -95,9 +95,13 @@
     }
 
     .event-body__inner {
-        display: flex;
+        display: grid;
         gap: 16px;
         margin: 40px 0 0;
+    }
+
+    .event-body__inner .event-body__image {
+        margin-bottom: 0;
     }
 
     .event-body__title {
