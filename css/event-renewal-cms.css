@@ -984,6 +984,10 @@ PC Responsive
         margin: 80px 0 0;
     }
 
+    .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
+        margin: 40px 0 0;
+    }
+
     .event-body__title {
         text-align: center;
         margin: 80px 0 0;
@@ -995,9 +999,13 @@ PC Responsive
         line-height: 48px;
     }
 
+    .event-body.type1 .table-container.deco.inner-bordered.center.compact ~ .event-info__note {
+        margin: 0;
+    }
+/* 
     .event-body.type1 .table-container.deco.inner-bordered.center.compact + .event-info__note {
         margin: 8px 0 0;
-    }
+    } */
 
 
 
