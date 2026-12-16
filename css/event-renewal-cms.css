@@ -971,12 +971,17 @@ PC Responsive
 
     .event-body.type1 {
         display: grid;
+        gap: 0;
     }
 
     .event-body__inner {
         display: flex;
         gap: 40px;
         align-items: flex-start;
+    }
+
+    .event-body .table-container.deco.inner-bordered.compact {
+        margin: 0;
     }
 
 
