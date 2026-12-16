@@ -1,5 +1,15 @@
 @charset "UTF-8";
 
+/* ==================================================
+   01. common
+================================================== */
+
+a:active,
+a:focus,
+a:hover {
+    text-decoration: none;
+}
+
 .event-detail__content .highlight {
     position: relative;
     font-weight: var(--emphasis-weight);
@@ -96,7 +106,7 @@
 
     .event-body__inner {
         display: grid;
-        gap: 16px;
+        gap: 8px;
         margin: 40px 0 0;
     }
 
