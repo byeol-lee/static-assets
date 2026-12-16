@@ -990,6 +990,7 @@ PC Responsive
 
     .event-body__title--heading {
         font-size: 32px;
+        font-weight: var(--hightlight-weight);
         line-height: 48px;
     }
 
