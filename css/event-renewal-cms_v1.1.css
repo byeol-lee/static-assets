@@ -76,7 +76,7 @@ a:hover {
 
 .event-info__text,
 .event-info__list {
-    margin: 40px 0 0;
+    margin: 40px auto 0;
 }
 
 /* ==================================================
@@ -92,13 +92,13 @@ a:hover {
 .event-body__inner {
     display: flex;
     gap: 40px;
-    margin: 80px 0 0;
+    margin: 80px auto 0;
    align-items: flex-start;
 }
 
 .event-body__title {
     text-align: center;
-    margin: 80px 0 0;
+    margin: 80px auto 0;
 }
 
 .event-body__title--heading {
@@ -108,7 +108,7 @@ a:hover {
 }
 
 .event-body.type1 .table-container.deco.inner-bordered.compact {
-    margin: 80px 0 0;
+    margin: 80px auto 0;
 }
 
 .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
@@ -123,8 +123,17 @@ a:hover {
     margin-top: 8px;
 }
 
+
 /* ==================================================
-   03. event-notice
+   03. event-cta
+================================================== */
+
+.event-cta {
+    margin: 80px auto 0;
+}
+
+/* ==================================================
+   04. event-notice
 ================================================== */
 
 .event-notice {
@@ -142,7 +151,7 @@ a:hover {
 }
 
 /* ==================================================
-   04. event-navigation
+   05. event-navigation
 ================================================== */
 
 .event-navigation {
@@ -175,7 +184,7 @@ a:hover {
     .event-body__inner {
         display: grid;
         gap: 8px;
-        margin: 40px 0 0;
+        margin: 40px auto 0;
     }
 
     .event-body__inner .event-body__image {
@@ -183,7 +192,7 @@ a:hover {
     }
 
     .event-body__title {
-        margin: 40px 0 0;
+        margin: 40px auto 0;
     }
 
     .event-body__title--heading {
@@ -192,7 +201,7 @@ a:hover {
     }
 
     .event-body.type1 .table-container.deco.inner-bordered.compact {
-        margin: 40px 0 0;
+        margin: 40px auto 0;
     }
 
     .event-body.type1 .event-body__title + .table-container.deco.inner-bordered.compact {
@@ -200,7 +209,15 @@ a:hover {
     }
 
     /* ==================================================
-       03. event-notice
+       03. event-cta
+    ================================================== */
+
+    .event-cta {
+        margin: 40px auto 0;
+    }
+
+    /* ==================================================
+       04. event-notice
     ================================================== */
 
     .event-notice {
@@ -214,7 +231,7 @@ a:hover {
     }
 
     /* ==================================================
-       04. event-navigation
+       05. event-navigation
     ================================================== */
 
     .event-navigation {
