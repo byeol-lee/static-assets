@@ -1496,6 +1496,13 @@
     .main-jeju .wedding + .yuminart {
         display: none;
     } */
+
+    #snowpark-event-list .no-item {
+        width: 100%;
+        padding: 60px 0;
+        text-align: center;
+        color: #666;
+    }
 </style>
 
 <!-- html -->
