@@ -1,5 +1,138 @@
 const activities = [
     {
+        program: 'luxury-yacht-tour',
+        title: '[중문] 럭셔리 요트 투어',
+        subtitle: '제주의 해안 절경과 낭만을 즐기는 요트 투어',
+        description: `
+        제주의 아름다운 해안 절경을 바다 위에서 만나는 럭셔리 요트 투어<br />
+        서귀포 대포항에서 출항하여 월평 주상절리, 월평동굴, 코끼리바위, 팡팽이덕, 진곶내까지 육지에서는 쉽게 만날 수 없는 제주의 아름다운 해안 풍경을 감상할 수 있습니다.<br />
+        약 60분간 진행되는 요트 투어에서는 바다 낚시를 즐길 수 있으며, 선상 푸드 코트에서 제주 로컬 쿠키와 라면, 생맥주, 와인, 주스 등 다양한 먹거리와 음료를 무료로 무제한 이용하실 수 있습니다.<br />
+        탁 트인 제주 바다 위에서 여유로운 휴식과 낭만을 즐기며 소중한 사람과 특별한 여행의 순간을 만들어 보세요.
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/ZgKe3rhwVr0uchUVL3IH_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/ZgKe3rhwVr0uchUVL3IH_1_',
+            '/api/editor/attach/view/default/2026/12/ORcyDWcHWEzXdbZkIqYQ_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        09:00 ~ 18:00
+        `,
+        priceGeneral: `
+        대인: 60,000원<br />
+        소인: 40,000원
+        `,
+        priceGuest: `
+        대인: 45,000원<br />
+        소인: 28,000원
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 대포동 2184-7<br />
+        (플레이스 캠프에서 차량으로 약 1시간 30분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 위 장소에 방문하시어 투숙 예약 내역 인증을 통하여 체크인 일자 기준 7일 이내 전용 혜택을 받으실 수 있습니다.<br />(파도가 높아 출항이 어려운 날에는 이용이 불가할 수 있으니 이용 전 사전 문의 부탁드립니다.)</p>
+        <p class="ref-bu-list">※ 소요 시간: 1시간</p>
+        <p class="ref-bu-list">※ 대인: 만 12세 이상/소인: 만 3세 이상 ~ 만 12세 미만</p>
+        <p class="ref-bu-list">※ 36개월 미만 유아는 무료로 탑승할 수 있습니다.</p>
+        <p class="ref-bu-list">※ 나이 제한 없이 모든 연령이 안전하게 탑승할 수 있습니다.</p>
+        <p class="ref-bu-list">※ 단체 및 단독(전세) 투어는 인원과 일정에 맞춰 따로 안내해 드립니다.</p>
+        `,
+        notice: false,
+        reservation: false,
+        inquiries: `<a href="tel:050714077785">0507-1407-7785</a>`,
+        display: true,
+    },
+    {
+        program: 'outdoor-escape-game',
+        title: '[성산] 야외방탈출',
+        subtitle: '성산마을 골목을 따라 단서를 찾는 야외 방탈출',
+        description: `
+        제주 성산마을을 배경으로 펼쳐지는 특별한 야외 방탈출,《메모리다이버》<br />
+        가상 인물 '고순자'의 이야기를 따라 성산마을의 골목과 숨은 장소를 탐방하며 단서를 발견하고 미션을 해결해 보세요.<br />
+        약 90 ~ 120분간 진행되며, 별도의 게임 키트 없이 스마트폰만으로 자유롭게 즐길 수 있습니다.<br />
+        <p class="ref-bu-list">※ 성산마을 내 지정된 출발 장소로 직접 이동 후 진행됩니다.</p>
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/UKNeXPfYVYmRGnrQiGL6_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/UKNeXPfYVYmRGnrQiGL6_1_',
+            '/api/editor/attach/view/default/2026/12/8LQvqXJMf0bFiuY1g9WN_1_',
+            '/api/editor/attach/view/default/2026/12/GAG2cLN2QI1JFtoq377u_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        08:00 ~ 15:00
+        `,
+        priceGeneral: `
+        1인 - 25,000원<br />
+        2인 - 39,000원<br />
+        3인 - 54,000원
+        `,
+        priceGuest: `
+        1인 - 20,000원<br />
+        2인 - 29,000원<br />
+        3인 - 39,000원
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 성산중앙로64번길 5-1, 2층<br />
+        (플레이스 캠프에서 차량으로 약 3분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 본 프로그램은 성산마을 내 지정된 출발 지점에서 스마트폰을 이용해 진행하는 자율형 도보 체험입니다.</p>
+        <p class="ref-bu-list">※ 체험 시작 가능 시간은 예약 시스템을 통해 확인하실 수 있습니다.</p>
+        <p class="ref-bu-list">※ 일몰 시각, 기상 상황 및 현장 여건에 따라 마지막 출발 시간이 앞당겨지거나 체험 이용이 제한될 수 있습니다.</p>
+        `,
+        notice: false,
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdZjamzJQUGDgUXLTm4F1ScuZWvZomIneodq9KJVaQ9pNEajw/viewform?usp=publish-editor',
+        inquiries: '',
+        display: true,
+    },
+    {
+        program: 'udo-submarine-tour',
+        title: '[성산] 우도잠수함',
+        subtitle: '성산일출봉과 우도 앞바다를 경험하는 해저관광',
+        description: `
+        제주의 아름다운 바다를 만나보는 수중 탐험 프로그램입니다.<br />
+        잠수함을 타고 우도 앞바다의 신비로운 수중 세계를 탐험하며, 다양한 해양생물과 바닷속 풍경을 감상해 보세요.<br />
+        성산항에서 출발하여 잠수함 체험을 즐긴 후 다시 성산항으로 돌아오는 코스로, 약 1시간 20분 동안 특별한 제주 바다 여행을 경험하실 수 있습니다.<br />
+        <p class="ref-bu-list">※ 본 상품은 우도 섬에 입도하지 않으며, 잠수함 체험 후 성산항으로 복귀하는 코스입니다.</p>
+        `,
+        thumbnail: '/api/editor/attach/view/default/2026/12/MEGL6k24Q5r480fBliWN_1_',
+        heroImage: [
+            '/api/editor/attach/view/default/2026/12/MEGL6k24Q5r480fBliWN_1_',
+            '/api/editor/attach/view/default/2026/12/B4NTqPDgEuKXV6DEViLv_1_',
+        ],
+        tags: ['REST', 'HEALING'],
+        category: 'REST',
+        date: ``,
+        duration: `
+        09:40 ~ 17:30
+        `,
+        priceGeneral: `
+        55,000원
+        `,
+        priceGuest: `
+        45,000원
+        `,
+        information: `
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 성산등용로 112-7<br />
+        (플레이스 캠프에서 차량으로 약 5분 소요)</p>
+        <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
+        <p class="ref-bu-list">※ 출항 시간은 09:45/10:30/11:15/13:30/14:15/15:00이며, 날짜별로 상이할 수 있습니다.</p>
+        <p class="ref-bu-list">※ 체험 소요 시간은 출항 시간부터 약 1시간 20분입니다.</p>
+        <p class="ref-bu-list">※ 출항 20분 전까지 매표소에 도착하여 승선신고서 작성 및 신분증 제시 후 발권해 주시기 바랍니다.</p>
+        <p class="ref-bu-list">※ 회차별 탑승 정원이 정해져 있으므로 사전 예약은 필수입니다.</p>
+        <p class="ref-bu-list">※ 운항 여부는 모객 상황에 따라 결정되며, 기상 상황 및 모객 부족, 선사 사정 등에 따라 운항이 취소 또는 변경될 수 있습니다.</p>
+        <p class="ref-bu-list">※ 우천 시에도 이용 가능하나, 운항 구역의 너울 및 해상 상황에 따라 운항 여부가 달라질 수 있으므로 이용 당일 오전 운항 여부를 확인해 주시기 바랍니다.</p>
+        `,
+        notice: false,
+        reservation: 'https://playcecamp.lscompany-coupon.com/?lscompanyResellerProductCode=PR24022123',
+        inquiries: `<a href="tel:0647842333">064-784-2333</a>`,
+        display: true,
+    },
+    {
         program: 'camellia-forest',
         title: '[남원] 동백포레스트',
         subtitle: '제주 자연 그대로의 선(善)을 지킨 동백나무 숲',
@@ -34,7 +167,7 @@ const activities = [
         2,000원 할인
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 남원읍 생기악로 53-38<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 남원읍 생기악로 53-38<br />
         (플레이스 캠프에서 차량으로 약 53분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 운영 시간 기준 1시간 전에는 입장이 마감됩니다.</p>
@@ -76,7 +209,7 @@ const activities = [
         50,000원(1인)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 3시간</p>
@@ -123,7 +256,7 @@ const activities = [
         소인 9,000원 
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 남원읍 신례동로 256<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 남원읍 신례동로 256<br />
         (플레이스 캠프에서 차량으로 약 45분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 운영 시간 기준 1시간 30분 전에는 입장이 마감됩니다.</p>
@@ -165,7 +298,7 @@ const activities = [
         (중복 할인 불가, 동반 4인까지)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 안덕면 병악로 166<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 안덕면 병악로 166<br />
         (플레이스 캠프에서 차량으로 약 1시간 30분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 운영 시간 기준 1시간 전에는 입장이 마감됩니다.</p>
@@ -245,7 +378,7 @@ const activities = [
         45,000원
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 약 120분</p>
@@ -291,7 +424,7 @@ const activities = [
         `,
         priceGuest: `30% 할인(최대 4인까지)`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 중문관광로 227-20 자롤로 뮤지엄<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 중문관광로 227-20 자롤로 뮤지엄<br />
         (플레이스 캠프에서 차량으로 약 1시간 23분 소요)</p>
         <p class="ref-bu-list">※  본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         `,
@@ -323,7 +456,7 @@ const activities = [
         priceGeneral: `50,000원`,
         priceGuest: `45,000원`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 상기 안내된 주소에서 먼저 집결한 후, 가이드가 직접 차량을 운전하거나 도보로 프로그램 진행 장소까지 동행합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 약 180분</p>
@@ -355,7 +488,7 @@ const activities = [
         priceGuest: `
         40,000원`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 상기 안내된 주소에서 먼저 집결한 후, 가이드가 직접 차량을 운전하거나 도보로 프로그램 진행 장소까지 동행합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 약 180분</p>
@@ -391,7 +524,7 @@ const activities = [
         (5ml 향수 추가 증정)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 표선면 토산리 468-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 표선면 토산리 468-1<br />
         (플레이스 캠프에서 차량으로 약 29분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 약 60분(향 취향 진단 약 4분 포함)</p>
@@ -425,7 +558,7 @@ const activities = [
         priceGeneral: `90,000원`,
         priceGuest: `85,000원`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 소요 시간: 50분</p>
@@ -464,7 +597,7 @@ const activities = [
         (전기 자전거 대여 + 가이드 동행 + 사진 촬영 지원)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 전기 자전거는 일반 자전거보다 주행 속도와 무게가 있어, 키 130cm 미만의 어린이는 탑승이 어려울 수 있습니다. </p>
@@ -507,11 +640,11 @@ const activities = [
         priceGeneral: `29,000원`,
         priceGuest: `20,000원`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 일출로 18, 3층<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 일출로 18, 3층<br />
         (플레이스 캠프에서 차량 약 1분, 도보 약 7분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 실내 운동화 필수 지참</p>
-        <p class="ref-bu-list">※ 주차 이용 시 성산보건지소(제주 서귀포시 성산읍 고성오조로 42)</p>
+        <p class="ref-bu-list">※ 주차 이용 시 성산보건지소(제주특별자치도 서귀포시 성산읍 고성오조로 42)</p>
         `,
         notice: `
         <ul class="dot-bu-list">
@@ -557,7 +690,7 @@ const activities = [
         `,
         priceGuest: `정상 요금 기준 5,000원 할인`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 환해장성로 941, 꿀꺽사진관<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 환해장성로 941, 꿀꺽사진관<br />
         (플레이스 캠프에서 도보 약 3분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         <p class="ref-bu-list">※ 사진 촬영 시 4×6 엽서 사이즈 인화 사진을 1인당 1장씩 제공합니다.</p>
@@ -600,7 +733,7 @@ const activities = [
         <p class="ref-bu-list">※ 소요 시간: 약 120분</p>
         <p class="ref-bu-list">※ 자세한 운영 시간은 예약 확정 시 당일 상황에 따라 안내드립니다.</p>
         <p class="ref-bu-list">※ 당일 날씨 및 기상 상황에 따라 가장 적합한 오름을 선정하여 진행합니다.</p>
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조리 941-1<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조리 941-1<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 상기 안내된 주소에서 먼저 집결한 후, 가이드가 직접 차량을 운전하거나 도보로 프로그램 진행 장소까지 동행합니다.</p>
         `,
@@ -711,7 +844,7 @@ const activities = [
         `,
         priceGuest: `20% 할인`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 섭지코지로 95, 아쿠아플라넷 제주<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 섭지코지로 95, 아쿠아플라넷 제주<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
         `,
@@ -798,7 +931,7 @@ const activities = [
         priceGeneral: `20,000원`,
         priceGuest: `15,000원`,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 성산중앙로 31, 1층<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 성산중앙로 31, 1층<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 24시간 무인 시스템으로 운영되는 헬스장으로 별도의 샤워 시설은 마련되어 있지 않습니다.</p>
         <p class="ref-bu-list">※ 본 프로그램은 진행 장소까지 개별 이동해주셔야 합니다.</p>
@@ -924,7 +1057,7 @@ const activities = [
         (2시간/장비 대여료 포함)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 환해장성로 923<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 환해장성로 923<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 플레이스 캠프가 아닌 프로그램 진행 장소까지 개별 이동해주셔야 합니다.</p>
         `,
@@ -978,7 +1111,7 @@ const activities = [
         1시간 90,000원(장비 대여료 별도)
         `,
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 환해장성로 923<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 환해장성로 923<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 플레이스 캠프가 아닌 프로그램 진행 장소까지 개별 이동해주셔야 합니다.</p>
         `,
@@ -1468,7 +1601,7 @@ const activities = [
         priceGeneral: '38,000원',
         priceGuest: '35,000원',
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조로 93, 포포 공방<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조로 93, 포포 공방<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 플레이스 캠프가 아닌 프로그램 진행 장소까지 개별 이동해 주셔야 합니다.</p>
         <p class="ref-bu-list">※ 본 프로그램은 11세 이상부터 참여 가능합니다.</p>
@@ -1499,7 +1632,7 @@ const activities = [
         priceGeneral: '28,000원',
         priceGuest: '25,000원',
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 오조로 93, 포포 공방<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 오조로 93, 포포 공방<br />
         (플레이스 캠프에서 차량으로 약 4분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 플레이스 캠프가 아닌 프로그램 진행 장소까지 개별 이동해 주셔야 합니다.</p>
         <p class="ref-bu-list">※ 본 프로그램은 11세 이상부터 참여 가능합니다.</p>
@@ -1535,7 +1668,7 @@ const activities = [
         priceGeneral: '31,000원',
         priceGuest: '26,000원',
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 표선면 성읍이리로 85<br />
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 표선면 성읍이리로 85<br />
         (플레이스 캠프에서 차량으로 약 25분 소요)</p>
         <p class="ref-bu-list">※ 본 프로그램은 플레이스 캠프가 아닌 프로그램 진행 장소까지 개별 이동해 주셔야 합니다.</p>
         <p class="ref-bu-list">※ 제공 항목: 2만원 상품(찻잔 2개 or 접시 or 머그 컵) + 상감기법 + 택배비 포함</p>
@@ -1580,7 +1713,7 @@ const activities = [
         priceGeneral: '35,000원',
         priceGuest: '30,000원',
         information: `
-        <p class="ref-bu-list">※ 장소: 제주 서귀포시 성산읍 동류암로 20, 플레이스 캠프 액티비티 라운지</p>
+        <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 동류암로 20, 플레이스 캠프 액티비티 라운지</p>
         <p class="ref-bu-list">※ 제공 항목: 요가 매트</p>
         <p class="ref-bu-list">※ 개인 준비물: 편안한 복장</p>
         <p class="ref-bu-list">※ 해당 클래스는 2인 이상 모객 시 진행되는 프로그램입니다.</p>
