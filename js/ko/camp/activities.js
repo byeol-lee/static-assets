@@ -88,7 +88,7 @@ const activities = [
         notice: false,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdZjamzJQUGDgUXLTm4F1ScuZWvZomIneodq9KJVaQ9pNEajw/viewform?usp=publish-editor',
         inquiries: '',
-        display: false,
+        display: true,
     },
     {
         program: 'udo-submarine-tour',
