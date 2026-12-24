@@ -86,7 +86,7 @@ const activities = [
         <p class="ref-bu-list">※ 일몰 시각, 기상 상황 및 현장 여건에 따라 마지막 출발 시간이 앞당겨지거나 체험 이용이 제한될 수 있습니다.</p>
         `,
         notice: false,
-        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdZjamzJQUGDgUXLTm4F1ScuZWvZomIneodq9KJVaQ9pNEajw/viewform?usp=publish-editor',
+        reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdNRcx74x_KZIqvMdLJF43x5w65UI8QHZdz3ppf_ADVu5WaKA/viewform?usp=dialog',
         inquiries: '',
         display: true,
     },
