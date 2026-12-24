@@ -1,11 +1,15 @@
 $(function () {
     const $list = $('#snowpark-event-list');
 
+    if (!$list.length) return;
+
+    const isMobile = $list.hasClass('thumb-img-list');
+
     const API_URL = '/api/board/event';
-    const DETAIL_URL = '/page/pyeongchang/board/event/';
+    const DETAIL_URL = (isMobile ? '/m' : '') + '/page/pyeongchang/board/event/';
     const IMAGE_URL = '/api/attach/view/event/';
     const TARGET_TAG = '#스노우파크';
-    const PAGE_SIZE = 10;
+    const PAGE_SIZE = isMobile ? 6 : 10;
 
     async function getEvents() {
         const events = [];
@@ -84,7 +88,7 @@ $(function () {
         });
 
         const $link = $('<a>', {
-            class: 'full-link',
+            class: isMobile ? 'link' : 'full-link',
             href: DETAIL_URL + id
         }).appendTo($item);
 
@@ -96,11 +100,21 @@ $(function () {
             ? '?v=' + encodeURIComponent(item.updtDttm)
             : '';
 
-        $('<img>', {
-            src: IMAGE_URL + id + '/thumbs_p/' + version,
-            alt: '',
-            loading: 'lazy'
-        }).appendTo($thumb);
+        const imageUrl = IMAGE_URL + id +
+            (isMobile ? '/thumbs_m/' : '/thumbs_p/') + version;
+
+        if (isMobile) {
+            $thumb.css({
+                'background-position': '50% center',
+                'background-image': `url("${imageUrl}")`
+            });
+        } else {
+            $('<img>', {
+                src: imageUrl,
+                alt: '',
+                loading: 'lazy'
+            }).appendTo($thumb);
+        }
 
         const $info = $('<div>', {
             class: 'info'
@@ -122,7 +136,7 @@ $(function () {
         }).appendTo($info);
 
         $('<div>', {
-            class: 'desc',
+            class: isMobile ? 'con' : 'desc',
             text: (
                 formatDate(item.hmpgVwFromDate) + ' ~ ' +
                 formatDate(item.hmpgVwToDate)
