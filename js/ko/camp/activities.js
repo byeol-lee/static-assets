@@ -6,7 +6,8 @@ const activities = [
         description: `
         제주의 아름다운 해안 절경을 바다 위에서 만나는 럭셔리 요트 투어<br />
         서귀포 대포항에서 출항하여 월평 주상절리, 월평동굴, 코끼리바위, 팡팽이덕, 진곶내까지 육지에서는 쉽게 만날 수 없는 제주의 아름다운 해안 풍경을 감상할 수 있습니다.<br />
-        약 60분간 진행되는 요트 투어에서는 바다 낚시를 즐길 수 있으며, 선상 푸드 코트에서 제주 로컬 쿠키와 라면, 생맥주, 와인, 주스 등 다양한 먹거리와 음료를 무료로 무제한 이용하실 수 있습니다.<br />
+        약 60분간 진행되는 요트 투어에서는 바다 낚시를 즐길 수 있으며, 선상 푸드 코트에서 제주 로컬 쿠키와 라면, 생맥주, 와인, 주스 등<br />
+        다양한 먹거리와 음료를 무료로 무제한 이용하실 수 있습니다.<br />
         탁 트인 제주 바다 위에서 여유로운 휴식과 낭만을 즐기며 소중한 사람과 특별한 여행의 순간을 만들어 보세요.
         `,
         thumbnail: '/api/editor/attach/view/default/2026/12/ZgKe3rhwVr0uchUVL3IH_1_',
@@ -21,12 +22,12 @@ const activities = [
         09:00 ~ 18:00
         `,
         priceGeneral: `
-        대인: 60,000원<br />
-        소인: 40,000원
+        대인 60,000원<br />
+        소인 40,000원
         `,
         priceGuest: `
-        대인: 45,000원<br />
-        소인: 28,000원
+        대인 45,000원<br />
+        소인 28,000원
         `,
         information: `
         <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 대포동 2184-7<br />
@@ -67,14 +68,14 @@ const activities = [
         08:00 ~ 15:00
         `,
         priceGeneral: `
-        1인 - 25,000원<br />
-        2인 - 39,000원<br />
-        3인 - 54,000원
+        1인 25,000원<br />
+        2인 39,000원<br />
+        3인 54,000원
         `,
         priceGuest: `
-        1인 - 20,000원<br />
-        2인 - 29,000원<br />
-        3인 - 39,000원
+        1인 20,000원<br />
+        2인 29,000원<br />
+        3인 39,000원
         `,
         information: `
         <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 성산중앙로64번길 5-1, 2층<br />
@@ -87,7 +88,7 @@ const activities = [
         notice: false,
         reservation: 'https://docs.google.com/forms/d/e/1FAIpQLSdZjamzJQUGDgUXLTm4F1ScuZWvZomIneodq9KJVaQ9pNEajw/viewform?usp=publish-editor',
         inquiries: '',
-        display: true,
+        display: false,
     },
     {
         program: 'udo-submarine-tour',
@@ -111,10 +112,10 @@ const activities = [
         09:40 ~ 17:30
         `,
         priceGeneral: `
-        55,000원
+        성인/청소년 55,000원
         `,
         priceGuest: `
-        45,000원
+        성인/청소년 45,000원
         `,
         information: `
         <p class="ref-bu-list">※ 장소: 제주특별자치도 서귀포시 성산읍 성산등용로 112-7<br />
