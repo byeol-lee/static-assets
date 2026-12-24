@@ -1613,6 +1613,42 @@
     <div class="main-thumb-list">
         <ul class="list">
             <li class="item">
+                <a href="/static/playcecamp/activities/program?program=luxury-yacht-tour"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/ZgKe3rhwVr0uchUVL3IH_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[중문] 럭셔리 요트 투어</div>
+                        <div class="info">제주의 해안 절경과 낭만을 즐기는 요트 투어</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
+                <a href="/static/playcecamp/activities/program?program=outdoor-escape-game"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/UKNeXPfYVYmRGnrQiGL6_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[성산] 야외방탈출</div>
+                        <div class="info">성산마을 골목을 따라 단서를 찾는 야외 방탈출</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
+                <a href="/static/playcecamp/activities/program?program=udo-submarine-tour"
+                    class="link promotion-link countable-banner">
+                    <div class="thumb">
+                        <img src="/api/editor/attach/view/default/2026/12/MEGL6k24Q5r480fBliWN_1_" alt="" class="img">
+                    </div>
+                    <div class="con">
+                        <div class="title">[성산] 우도잠수함</div>
+                        <div class="info">성산일출봉과 우도 앞바다를 경험하는 해저관광</div>
+                    </div>
+                </a>
+            </li>
+            <li class="item">
                 <a href="/static/playcecamp/activities/program?program=camellia-forest"
                     class="link promotion-link countable-banner">
                     <div class="thumb">
@@ -1669,42 +1705,6 @@
                     <div class="con">
                         <div class="title">[제주공항] 프라이빗 퍼퓸 클래스</div>
                         <div class="info">100여 가지 프리미엄 향료로 완성하는 나만의 향수</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=sunrise-ride"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/12/utGLG53TXTRxwOxfCpN8_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[성산] 일출 라이드</div>
-                        <div class="info">성산 해안길을 달리고 오름에서 맞이하는 일출</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=zarolo-museum"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/11/DnnFFjjdpkEWt3Oks0cC_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[중문] 자롤로 뮤지엄</div>
-                        <div class="info">안경 없이 즐기는 3D·홀로그램 미디어 아트</div>
-                    </div>
-                </a>
-            </li>
-            <li class="item">
-                <a href="/static/playcecamp/activities/program?program=secret-grass-tour"
-                    class="link promotion-link countable-banner">
-                    <div class="thumb">
-                        <img src="/api/editor/attach/view/default/2026/11/AZid8Xf7mXpx9QnXIWB3_1_" alt="" class="img">
-                    </div>
-                    <div class="con">
-                        <div class="title">[표선] 시크릿 억새 투어</div>
-                        <div class="info">제주의 숨은 억새 스팟 속에서 만나는 쉼</div>
                     </div>
                 </a>
             </li>
